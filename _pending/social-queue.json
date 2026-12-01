@@ -624,5 +624,152 @@
     "Posted At": "",
     "media": "2026-11-29-chatgpt-live-dictation.png",
     "exported_at": "2026-11-25"
+  },
+  {
+    "id": "2026-12-02-ai-agent-pizza-uk",
+    "added": "2026-12-01",
+    "Date": "2026-12-02 19:00",
+    "Platform": "All",
+    "Format": "Photo",
+    "Content Type": "AI News",
+    "Topic": "An AI agent bought pizza in the UK without a card",
+    "Caption Notes": "A UK first: an AI agent has paid for a real order without using a card. As part of an FCA trial, Papa John's AI agent ordered nine mini pizzas and paid straight from a Lloyds account through TrueLayer.\n\nHow it stayed safe:\n• Nobody shared account numbers or passwords\n• The agent had a spending limit for each order and for each month\n• The customer confirmed the order before it went through\n\nIt's only a trial for now, but this is where shopping is heading. Always check the limits before you let an agent spend for you.\nSource: The Guardian, 27 Nov 2026. More AI news, no fluff, over on X: @CaroBuildsUK",
+    "x_text": "A UK first: an AI agent paid for a real order without a card. In an FCA trial, Papa John's AI agent ordered nine mini pizzas and paid from a Lloyds account through TrueLayer, with spending limits and customer confirmation. Source: The Guardian, 27 Nov 2026.",
+    "graphic": {
+      "headline": "AI just paid for pizza",
+      "highlight": "pizza",
+      "lines": [
+        "No card",
+        "No passwords shared",
+        "Spending limit set"
+      ],
+      "source": "Source: The Guardian, 27 Nov 2026"
+    },
+    "alt_text": "The headline \"AI just paid for pizza\" above three lines: \"No card\", \"No passwords shared\", \"Spending limit set\".",
+    "label": "news",
+    "source_url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
+    "checked_sources": [
+      "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer"
+    ],
+    "Status": "publer",
+    "Posted At": "",
+    "media": "2026-12-02-ai-agent-pizza-uk.png"
+  },
+  {
+    "id": "2026-12-03-fca-ai-investment-scams",
+    "added": "2026-12-01",
+    "Date": "2026-12-03 19:00",
+    "Platform": "All",
+    "Format": "Photo",
+    "Content Type": "AI News",
+    "Topic": "AI investment scam reports up nearly 400%",
+    "Caption Notes": "Reports of investment fraud that mention AI are up nearly 400% in a year, from 193 to 956, according to new FCA figures. Victims lost an average of £28,188.\n\nA third of UK adults (33%) think they've seen an AI-made investment ad in the past year. Martin Lewis is the famous face people most often spotted in the fakes.\n\nUnder half of us (49%) think we could tell whether a video or voice of a well-known person is fake. So don't try to spot it. Check it: look the firm up on the FCA's Firm Checker before you send a penny.\nSource: FCA, 26 Nov 2026. More AI news, no fluff, over on X: @CaroBuildsUK",
+    "x_text": "Reports of investment fraud that mention AI are up nearly 400% in a year, from 193 to 956, according to new FCA figures. Victims lost an average of £28,188. Don't try to spot a fake: check the firm on the FCA's Firm Checker first. Source: FCA, 26 Nov 2026.",
+    "graphic": {
+      "headline": "AI investment scams up nearly 400%",
+      "highlight": "400%",
+      "lines": [
+        "193 → 956 reports",
+        "Check the firm before you pay"
+      ],
+      "source": "Source: FCA, 26 Nov 2026"
+    },
+    "alt_text": "The headline \"AI investment scams up nearly 400%\" above \"193 → 956 reports\" and \"Check the firm before you pay\".",
+    "label": "news",
+    "source_url": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+    "checked_sources": [
+      "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise"
+    ],
+    "Status": "publer",
+    "Posted At": "",
+    "media": "2026-12-03-fca-ai-investment-scams.png"
+  },
+  {
+    "id": "2026-12-04-ai-christmas-deals",
+    "added": "2026-12-01",
+    "Date": "2026-12-04 19:00",
+    "Platform": "All",
+    "Format": "Photo",
+    "Content Type": "AI News",
+    "Topic": "Don't trust AI to find the cheapest Christmas deal",
+    "Caption Notes": "Using a chatbot for Christmas shopping? Check the price yourself.\n\nWhen Which? asked ChatGPT for the lowest price on 25 popular products, it got the right price and retailer for only 8. Other answers had the wrong price, the wrong model, or missed a cheaper shop.\n\nWhen the BBC tried four free AI tools for a TV deal, they got dead links, full prices and products that were no longer listed.\n\nUse AI to shortlist what to buy. Then check the price on the retailer's own site.\nSources: Which? (Oct 2026) and BBC News, 21 Nov 2026. More AI news, no fluff, over on X: @CaroBuildsUK",
+    "x_text": "When Which? asked ChatGPT for the lowest price on 25 products, it got the right price and retailer for only 8. The BBC found dead links and full prices too. Use AI to shortlist, then check the price on the retailer's own site. Sources: Which? (Oct 2026) and BBC News, 21 Nov 2026.",
+    "graphic": {
+      "headline": "AI isn't a bargain hunter",
+      "highlight": "bargain hunter",
+      "lines": [
+        "Right price: 8 out of 25",
+        "Check it yourself"
+      ],
+      "source": "Source: Which? and BBC News, Nov 2026"
+    },
+    "alt_text": "The headline \"AI isn't a bargain hunter\" above \"Right price: 8 out of 25\" and \"Check it yourself\".",
+    "label": "news",
+    "source_url": "https://www.which.co.uk/news/article/can-you-get-a-good-deal-in-the-sales-using-ai-aJecz4r1AkR4",
+    "checked_sources": [
+      "https://www.which.co.uk/news/article/can-you-get-a-good-deal-in-the-sales-using-ai-aJecz4r1AkR4",
+      "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o"
+    ],
+    "Status": "publer",
+    "Posted At": "",
+    "media": "2026-12-04-ai-christmas-deals.png"
+  },
+  {
+    "id": "2026-12-05-anthropic-pauses-next-model",
+    "added": "2026-12-01",
+    "Date": "2026-12-05 19:00",
+    "Platform": "All",
+    "Format": "Photo",
+    "Content Type": "AI News",
+    "Topic": "The company behind Claude is pausing its next AI to work on safety",
+    "Caption Notes": "Anthropic, the company behind Claude, has put off training its next AI model until at least January so it can work on safety and security.\n\nCEO Dario Amodei says this was planned, not a reaction to any incident. Anthropic will also wait 14 days after training each new top model before using it to help build the next one.\n\nOn the same day, OpenAI's Sam Altman and Greg Brockman called for limits on how far AI should outpace human intelligence.\n\nThe two biggest names in AI are both talking about slowing down. Worth noticing.\nSource: Axios, 30 Nov 2026. More AI news, no fluff, over on X: @CaroBuildsUK",
+    "x_text": "Anthropic has put off training its next AI model until at least January so it can work on safety and security. On the same day, OpenAI's Sam Altman and Greg Brockman called for limits on how far AI should outpace human intelligence. Source: Axios, 30 Nov 2026.",
+    "graphic": {
+      "headline": "AI's big names hit pause",
+      "highlight": "pause",
+      "lines": [
+        "Anthropic delays its next model to January",
+        "OpenAI calls for limits"
+      ],
+      "source": "Source: Axios, 30 Nov 2026"
+    },
+    "alt_text": "The headline \"AI's big names hit pause\" above \"Anthropic delays its next model to January\" and \"OpenAI calls for limits\".",
+    "label": "news",
+    "source_url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+    "checked_sources": [
+      "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+    ],
+    "Status": "publer",
+    "Posted At": "",
+    "media": "2026-12-05-anthropic-pauses-next-model.png"
+  },
+  {
+    "id": "2026-12-06-chatgpt-space",
+    "added": "2026-12-01",
+    "Date": "2026-12-06 19:00",
+    "Platform": "All",
+    "Format": "Photo",
+    "Content Type": "AI News",
+    "Topic": "ChatGPT Space: to-do lists that update themselves (Plus users)",
+    "Caption Notes": "If you pay for ChatGPT Plus, there's a new Space tab in the sidebar. It replaces Library.\n\nIn Space you can make pages and slides with ChatGPT, share them with other people who have Space, and set them to update themselves from apps you've connected.\n\nIdeas to try:\n• A to-do list that keeps itself up to date\n• A family plan for the Christmas holidays\n• A project page that pulls in the latest decisions\n\nIt's rolling out globally to Plus users aged 18+. Free users can't open shared pages.\nSource: OpenAI release notes, 20 Nov 2026. More AI news, no fluff, over on X: @CaroBuildsUK",
+    "x_text": "If you pay for ChatGPT Plus, there's a new Space tab in the sidebar. It replaces Library. You can make pages and slides, share them, and set them to update from apps you've connected. It's rolling out to Plus users aged 18+. Source: OpenAI release notes, 20 Nov 2026.",
+    "graphic": {
+      "headline": "ChatGPT's new Space",
+      "highlight": "Space",
+      "lines": [
+        "Pages that update themselves",
+        "Plus users, rolling out now"
+      ],
+      "source": "Source: OpenAI release notes, 20 Nov 2026"
+    },
+    "alt_text": "The headline \"ChatGPT's new Space\" above \"Pages that update themselves\" and \"Plus users, rolling out now\".",
+    "label": "news",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "checked_sources": [
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ],
+    "Status": "publer",
+    "Posted At": "",
+    "media": "2026-12-06-chatgpt-space.png"
   }
 ]
