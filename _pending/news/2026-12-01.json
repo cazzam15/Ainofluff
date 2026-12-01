@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "slug": "pm-burnham-humans-must-control-ai",
+  "company": "Prime Minister's Office",
+  "headline": "PM Andy Burnham: humans must stay in control of AI, and the DWP attack used AI",
+  "summary": "Andy Burnham told the Liaison Committee on 30 November that AI is advancing faster than expected and called for world rules to keep humans in charge. He also said the recent attack on the DWP appears to have used AI tools.",
+  "body": [
+    "Prime Minister Andy Burnham spoke at Parliament’s Liaison Committee on 30 November. He said AI could soon reach a point where it improves itself “without human direction in ways that we can’t fully understand or guarantee we could control”. He set up a new AI Cabinet Committee, which he will chair.",
+    "The UK takes on the G20 Presidency next year, and Burnham wants countries to sign a “Manchester Compact” on AI safety. He is pushing four guardrails: AI does what we want and people can step in when it goes wrong; developers tell governments and the public about risks and report incidents fast; independent experts check their work; and AI stays out of the hands of bad actors.",
+    "Closer to home, he said investigations into the recent attack on the Department for Work and Pensions (DWP) are ongoing, but “the speed and nature of the attack suggested it was enabled by AI tools”. He has ordered an urgent investigation and a review of every government department’s cyber defences.",
+    "The government also plans to pass the Cyber Security and Resilience Bill. It would make health, energy and water services report serious cyber attacks within 24 hours. A National Cyber Action Plan follows on 9 December."
+  ],
+  "do_this": [],
+  "source_url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+  "source_name": "No 10’s announcement on GOV.UK",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.gov.uk/search/news-and-communications?keywords=AI&order=updated-newest",
+    "https://www.gov.uk/search/news-and-communications?keywords=artificial+intelligence&order=updated-newest",
+    "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"
+  ]
+}
