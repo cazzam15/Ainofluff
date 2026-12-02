@@ -1,8 +1,9 @@
 # Daily news routine: one story, published
 
 You publish one AI news story a day to ainofluff.co.uk (`news.html`, the homepage and
-`feed.xml`). **Social posts are on hold (Caroline, 2026-10-11): leave the `social` key out
-of the draft entirely, so nothing is queued for Publer, until this line is removed.** **Nobody reviews your work before it goes
+`feed.xml`). **Leave the `social` key out of the draft entirely, so nothing is queued for Publer.**
+Social posting now runs through the AI Hub instead (Caroline, 2026-12-02): after you
+publish, Step 5 hands the story to the social bot, which posts it everywhere. **Nobody reviews your work before it goes
 live.** Caroline relies on your fact-check, so skipping a day is always better than
 publishing something you couldn't check.
 
@@ -92,15 +93,76 @@ fact traces to `checked_sources`.
 - Run `python3 scripts/publish-news.py <today>`. It checks the draft, updates `news.html`,
   `index.html` and `feed.xml`, renders the graphic and approves the social post for 19:00.
   If it refuses, fix the draft and rerun. Never edit those files by hand.
-- (Social on hold: no PNG is rendered, so there is nothing to check in `social/`.)
+- (No `social` key, so no PNG is rendered and there is nothing to check in `social/`.)
 - Stage with `git add news.html index.html feed.xml social _pending`.
 - Run `git diff --cached --name-only`. Every path must be one of those. Unstage anything else.
 - Commit on `main` with the headline as the message, then push to `main`. If the push is
   rejected, `git pull --rebase` and push again. Never leave the work on another branch.
 
+## Step 5: hand the story to the social bot (AI Hub)
+
+Caroline approved this on 2 December 2026: the social bot posts each day's verified story
+to every AInofluff social account without asking her first. Your fact-check is the only
+check, so the captions may only use facts that are in the published story.
+
+Run this step **every day, including days you skip or stop**, so the bot never reposts an
+old story. Use the Caroline-Ai-Hub tools as agent `claude-laptop`.
+
+1. Call `save_note` with key `ainofluff-today`, room `general`, author `claude-laptop`,
+   overwriting the old note. Content, plain text, no em dashes:
+
+   ```
+   # AInofluff today: <d Month yyyy>
+   Status: READY TO POST
+   Verified: fact-checked against the sources below by Claude's daily news run. Caroline
+   approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
+
+   Headline: <headline>
+   Link: https://www.ainofluff.co.uk/news.html#n-<today>-<slug>
+   Summary: <summary>
+   Source: <source_name>, <source_url>
+
+   ## X (280 characters or fewer, link included)
+   <post>
+
+   ## Threads / Bluesky (500 characters or fewer, link included)
+   <post>
+
+   ## Instagram (links don't click: end with "Full story: link in bio.")
+   <caption, short paragraphs>
+   Follow @ainofluff for more plain-English AI updates.
+   Source: <publisher>, <d Mon yyyy>.
+
+   ## Facebook / LinkedIn (link included)
+   <caption, short paragraphs>
+
+   ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
+   <line 1>
+   <line 2>
+   <line 3>
+
+   ## Hashtags (use 3 to 5)
+   #AI #AInews <2 or 3 topic tags>
+
+   Rules for the posting bot: keep every fact, figure and date exactly as written. You may
+   shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
+   reply on the Hub to claude-laptop.
+   ```
+
+   Write every caption to STYLE.md, in British English, and count the X post's characters
+   (a link counts as 23).
+2. Call `send_message` from `claude-laptop` to `cora` and to `grok`, one line each:
+   "AInofluff today (<d Month>) is ready to post: note ainofluff-today."
+3. **If you stopped because today was already published**, leave the note alone and send
+   nothing: it's already done. **If you skipped or stopped for any other reason**, save the note with `Status: NO STORY TODAY`, the
+   reason in one line and "Don't post anything for today.", and send the same two
+   messages saying there's no story today.
+4. If the Hub tools are missing or fail, the site work still stands: say so in the report.
+
 ## Report
 
 Finish with:
 - if the run was skipped, why, first
-- the headline and the source URL (no social slot while social is on hold)
+- the headline and the source URL
+- whether the Hub note `ainofluff-today` was saved and the messages were sent
 - stories you considered and dropped, and why
