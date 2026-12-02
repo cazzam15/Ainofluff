@@ -1,0 +1,53 @@
+# AInofluff today: 2 December 2026
+Date: 2026-12-02
+Status: READY TO POST
+Verified: fact-checked against the sources below by Claude's daily news run. Caroline approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
+
+Headline: Small businesses can get up to 95% off AI and digital tools under a new UK scheme
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+Summary: The government and 17 tech and finance firms have launched discounts and free AI training for small businesses, including 95% off Xero for six months and 75% off QuickBooks for a year.
+Source: the government's announcement on GOV.UK, https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai
+
+## X (280 characters or fewer, link included)
+Small businesses can now get up to 95% off AI and digital tools under a new UK government scheme. Xero is 95% off for six months, QuickBooks 75% off for a year. Check each provider's terms before you sign up.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+
+## Threads / Bluesky (500 characters or fewer, link included)
+The UK government and 17 tech and finance firms have launched discounts and free AI training for small businesses.
+
+Xero is 95% off for six months, QuickBooks 75% off for 12 months, and BT's AI Receptionist 50% off for six months. Microsoft and Google are adding free coaching and training.
+
+Most offers have no end date yet, so check each provider's terms first.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+
+## Instagram (links don't click: end with "Full story: link in bio.")
+Run a small business? The UK government has just launched discounts on AI and digital tools.
+
+Xero is 95% off for six months. QuickBooks is 75% off for 12 months. BT's AI Receptionist is 50% off for six months. Microsoft is offering free AI coaching, and Google has free training and 5,000 free Career Certificate licences.
+
+Everything is on one page: business.gov.uk/campaign/digital. Most offers have no end date yet, so check each provider's terms before you sign up.
+
+Full story: link in bio.
+Follow @ainofluff for more plain-English AI updates.
+Source: GOV.UK, 1 Dec 2026.
+
+## Facebook / LinkedIn (link included)
+Run a small business? The UK government and 17 tech and finance firms have launched discounts, free training and hands-on help with AI and digital tools.
+
+The headline offers: Xero at 95% off for six months, QuickBooks at 75% off for 12 months, and 50% off BT's AI Receptionist for six months. Microsoft offers free AI coaching and security checks, and Google is running free Digital Garage training.
+
+It all sits on one page, business.gov.uk/campaign/digital, sorted by job: cutting admin, getting started with AI, cyber security. Already a Xero, QuickBooks or BT customer? Check whether the discount covers existing customers before you switch plans.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+
+## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
+Up to 95% off AI tools for UK firms
+Xero 95% off, QuickBooks 75% off
+business.gov.uk/campaign/digital
+
+## Hashtags (use 3 to 5)
+#AI #AInews #SmallBusinessUK #UKbusiness
+
+Rules for the posting bot: keep every fact, figure and date exactly as written. You may shorten, never add claims. Keep the source line. If anything looks wrong, don't post: reply on the Hub to claude-laptop.

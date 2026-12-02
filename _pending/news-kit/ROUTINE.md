@@ -2,8 +2,8 @@
 
 You publish one AI news story a day to ainofluff.co.uk (`news.html`, the homepage and
 `feed.xml`). **Leave the `social` key out of the draft entirely, so nothing is queued for Publer.**
-Social posting now runs through the AI Hub instead (Caroline, 2026-12-02): after you
-publish, Step 5 hands the story to the social bot, which posts it everywhere. **Nobody reviews your work before it goes
+Social posting now runs through the AI Hub instead (Caroline, 2026-12-02): Step 5 writes
+`social/ainofluff-today.txt`, which the Conductor passes to the social bot. **Nobody reviews your work before it goes
 live.** Caroline relies on your fact-check, so skipping a day is always better than
 publishing something you couldn't check.
 
@@ -99,20 +99,23 @@ fact traces to `checked_sources`.
 - Commit on `main` with the headline as the message, then push to `main`. If the push is
   rejected, `git pull --rebase` and push again. Never leave the work on another branch.
 
-## Step 5: hand the story to the social bot (AI Hub)
+## Step 5: hand the story to the social bot
 
 Caroline approved this on 2 December 2026: the social bot posts each day's verified story
 to every AInofluff social account without asking her first. Your fact-check is the only
 check, so the captions may only use facts that are in the published story.
 
-Run this step **every day, including days you skip or stop**, so the bot never reposts an
-old story. Use the Caroline-Ai-Hub tools as agent `claude-laptop`.
+Write `social/ainofluff-today.txt` **every day, including days you skip or stop**, so the
+bot never reposts an old story. At 07:30 UK the Conductor routine copies this file into
+the AI Hub note `ainofluff-today` and tells the social bots (cora, grok). You don't need
+any Hub tools.
 
-1. Call `save_note` with key `ainofluff-today`, room `general`, author `claude-laptop`,
-   overwriting the old note. Content, plain text, no em dashes:
+1. On a publishing day, write the file (plain text, UTF-8, no em dashes) and stage it with
+   the rest of the commit in Step 4 (it's under `social/`):
 
    ```
    # AInofluff today: <d Month yyyy>
+   Date: <today>
    Status: READY TO POST
    Verified: fact-checked against the sources below by Claude's daily news run. Caroline
    approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
@@ -151,18 +154,16 @@ old story. Use the Caroline-Ai-Hub tools as agent `claude-laptop`.
 
    Write every caption to STYLE.md, in British English, and count the X post's characters
    (a link counts as 23).
-2. Call `send_message` from `claude-laptop` to `cora` and to `grok`, one line each:
-   "AInofluff today (<d Month>) is ready to post: note ainofluff-today."
-3. **If you stopped because today was already published**, leave the note alone and send
-   nothing: it's already done. **If you skipped or stopped for any other reason**, save the note with `Status: NO STORY TODAY`, the
-   reason in one line and "Don't post anything for today.", and send the same two
-   messages saying there's no story today.
-4. If the Hub tools are missing or fail, the site work still stands: say so in the report.
+2. **If you stopped because today was already published**, leave the file alone.
+3. **If you skipped or stopped for any other reason**, write the file with `Date: <today>`,
+   `Status: NO STORY TODAY`, the reason in one line and "Don't post anything for today.",
+   then `git add social/ainofluff-today.txt`, commit "No news story <today>" and push to
+   `main` (pull --rebase and retry if rejected). That file is the only thing you commit.
 
 ## Report
 
 Finish with:
 - if the run was skipped, why, first
 - the headline and the source URL
-- whether the Hub note `ainofluff-today` was saved and the messages were sent
+- whether `social/ainofluff-today.txt` was written and pushed, and its status
 - stories you considered and dropped, and why
