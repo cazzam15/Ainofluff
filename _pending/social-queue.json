@@ -653,7 +653,8 @@
     ],
     "Status": "publer",
     "Posted At": "",
-    "media": "2026-12-02-ai-agent-pizza-uk.png"
+    "media": "2026-12-02-ai-agent-pizza-uk.png",
+    "exported_at": "2026-12-02"
   },
   {
     "id": "2026-12-03-fca-ai-investment-scams",
@@ -682,7 +683,8 @@
     ],
     "Status": "publer",
     "Posted At": "",
-    "media": "2026-12-03-fca-ai-investment-scams.png"
+    "media": "2026-12-03-fca-ai-investment-scams.png",
+    "exported_at": "2026-12-02"
   },
   {
     "id": "2026-12-04-ai-christmas-deals",
@@ -712,7 +714,8 @@
     ],
     "Status": "publer",
     "Posted At": "",
-    "media": "2026-12-04-ai-christmas-deals.png"
+    "media": "2026-12-04-ai-christmas-deals.png",
+    "exported_at": "2026-12-02"
   },
   {
     "id": "2026-12-05-anthropic-pauses-next-model",
@@ -741,7 +744,8 @@
     ],
     "Status": "publer",
     "Posted At": "",
-    "media": "2026-12-05-anthropic-pauses-next-model.png"
+    "media": "2026-12-05-anthropic-pauses-next-model.png",
+    "exported_at": "2026-12-02"
   },
   {
     "id": "2026-12-06-chatgpt-space",
@@ -770,6 +774,7 @@
     ],
     "Status": "publer",
     "Posted At": "",
-    "media": "2026-12-06-chatgpt-space.png"
+    "media": "2026-12-06-chatgpt-space.png",
+    "exported_at": "2026-12-02"
   }
 ]
