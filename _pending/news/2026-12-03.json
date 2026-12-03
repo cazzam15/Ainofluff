@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "slug": "chatgpt-dots-plus-uk",
+  "company": "OpenAI",
+  "headline": "ChatGPT’s always-on assistants, called dots, now reach UK Plus subscribers",
+  "summary": "OpenAI has brought dots, assistants that keep working between your chats, to ChatGPT Plus worldwide, and opened them up to plans in the UK, EEA and Switzerland.",
+  "body": [
+    "OpenAI announced on 2 December that it is bringing dots to ChatGPT Plus worldwide and expanding them across plans to the UK, the European Economic Area and Switzerland. Dots now sit on the Plus, Pro, Business Standard and Business Premium plans. When dots launched in September, Pro access left out the UK.",
+    "A dot is a personal assistant inside ChatGPT that keeps going after you close the chat. OpenAI’s examples include flagging a price increase or catching a clash in your diary. You can reach yours in ChatGPT or Slack, or call it in ChatGPT or through Apple CarPlay. OpenAI’s release notes say you need to be 18 or over.",
+    "You stay in charge of the big moves. A dot drafts an email and waits for your approval before sending, and you approve every purchase. A new Activity view shows what your dot is working on and watching. OpenAI’s Wallet payment feature for dots covers US users only, so UK users don’t get it.",
+    "OpenAI says dots come with Plus, Pro and Business plans, with temporarily extended usage. It hasn’t said how long that extra allowance lasts."
+  ],
+  "do_this": [
+    "On a Plus or Pro plan? Open chatgpt.com/dots on a computer, or look for your dot in the ChatGPT app.",
+    "Start with one small, ongoing job, such as watching a renewal price, before you let a dot near your inbox or diary.",
+    "Visit the new dots Privacy Center to see what your dot can access and manage your privacy choices."
+  ],
+  "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+  "source_name": "OpenAI’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ]
+}

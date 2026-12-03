@@ -1,53 +1,59 @@
-# AInofluff today: 2 December 2026
-Date: 2026-12-02
+# AInofluff today: 3 December 2026
+Date: 2026-12-03
 Status: READY TO POST
-Verified: fact-checked against the sources below by Claude's daily news run. Caroline approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
+Verified: fact-checked against the sources below by Claude's daily news run. Caroline
+approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Small businesses can get up to 95% off AI and digital tools under a new UK scheme
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
-Summary: The government and 17 tech and finance firms have launched discounts and free AI training for small businesses, including 95% off Xero for six months and 75% off QuickBooks for a year.
-Source: the government's announcement on GOV.UK, https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai
+Headline: ChatGPT’s always-on assistants, called dots, now reach UK Plus subscribers
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
+Summary: OpenAI has brought dots, assistants that keep working between your chats, to ChatGPT Plus worldwide, and opened them up to plans in the UK, EEA and Switzerland.
+Source: OpenAI’s announcement, https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
 
 ## X (280 characters or fewer, link included)
-Small businesses can now get up to 95% off AI and digital tools under a new UK government scheme. Xero is 95% off for six months, QuickBooks 75% off for a year. Check each provider's terms before you sign up.
-
-https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+ChatGPT’s dots have reached UK Plus users. A dot keeps working after you close the chat, flagging a price rise or a diary clash. It waits for your OK before sending an email or buying anything. You need to be 18+.
+https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-The UK government and 17 tech and finance firms have launched discounts and free AI training for small businesses.
+ChatGPT’s dots now reach Plus subscribers in the UK, OpenAI announced on 2 December.
 
-Xero is 95% off for six months, QuickBooks 75% off for 12 months, and BT's AI Receptionist 50% off for six months. Microsoft and Google are adding free coaching and training.
+A dot is an assistant that keeps working after you close the chat. OpenAI’s examples: flagging a price rise or catching a clash in your diary.
 
-Most offers have no end date yet, so check each provider's terms first.
+It drafts emails and waits for your approval before sending. You approve every purchase. You need to be 18 or over.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+Plain-English rundown:
+https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Run a small business? The UK government has just launched discounts on AI and digital tools.
+ChatGPT’s dots have arrived for UK Plus subscribers.
 
-Xero is 95% off for six months. QuickBooks is 75% off for 12 months. BT's AI Receptionist is 50% off for six months. Microsoft is offering free AI coaching, and Google has free training and 5,000 free Career Certificate licences.
+A dot is an assistant that carries on after you close the chat. OpenAI says it can flag a price rise or catch a clash in your diary.
 
-Everything is on one page: business.gov.uk/campaign/digital. Most offers have no end date yet, so check each provider's terms before you sign up.
+You keep the final say. It drafts emails and waits for your approval, and you approve every purchase. A new Activity view shows what it’s working on.
+
+You need to be 18 or over. Find yours at chatgpt.com/dots or in the ChatGPT app.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: GOV.UK, 1 Dec 2026.
+Source: OpenAI, 2 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Run a small business? The UK government and 17 tech and finance firms have launched discounts, free training and hands-on help with AI and digital tools.
+ChatGPT’s dots now reach Plus subscribers in the UK. OpenAI announced the change on 2 December, alongside Pro, Business Standard and Business Premium plans in the UK, EEA and Switzerland.
 
-The headline offers: Xero at 95% off for six months, QuickBooks at 75% off for 12 months, and 50% off BT's AI Receptionist for six months. Microsoft offers free AI coaching and security checks, and Google is running free Digital Garage training.
+A dot keeps working between your chats. OpenAI’s examples include flagging a price increase or catching a clash in your diary. You can reach it in ChatGPT or Slack, or call it through Apple CarPlay.
 
-It all sits on one page, business.gov.uk/campaign/digital, sorted by job: cutting admin, getting started with AI, cyber security. Already a Xero, QuickBooks or BT customer? Check whether the discount covers existing customers before you switch plans.
+It waits for your approval before sending an email, and you approve every purchase. Start with one small job, like watching a renewal price, before you hand over your inbox.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-02-small-business-ai-discounts-uk
+Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
+Source: OpenAI, 2 Dec 2026.
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Up to 95% off AI tools for UK firms
-Xero 95% off, QuickBooks 75% off
-business.gov.uk/campaign/digital
+ChatGPT dots reach UK Plus users
+It works on after you close the chat
+You approve emails and purchases
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #SmallBusinessUK #UKbusiness
+#AI #AInews #ChatGPT #OpenAI
 
-Rules for the posting bot: keep every fact, figure and date exactly as written. You may shorten, never add claims. Keep the source line. If anything looks wrong, don't post: reply on the Hub to claude-laptop.
+Rules for the posting bot: keep every fact, figure and date exactly as written. You may
+shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
+reply on the Hub to claude-laptop.
