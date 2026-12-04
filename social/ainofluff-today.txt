@@ -1,58 +1,55 @@
-# AInofluff today: 3 December 2026
-Date: 2026-12-03
+# AInofluff today: 4 December 2026
+Date: 2026-12-04
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: ChatGPT’s always-on assistants, called dots, now reach UK Plus subscribers
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
-Summary: OpenAI has brought dots, assistants that keep working between your chats, to ChatGPT Plus worldwide, and opened them up to plans in the UK, EEA and Switzerland.
-Source: OpenAI’s announcement, https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+Headline: UK cyber agency says AI encryption discovery doesn’t threaten new security standards
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
+Summary: AI helped find a theoretical attack on the maths behind the newest encryption standards. The UK’s National Cyber Security Centre says it poses no threat to them, and its advice hasn’t changed.
+Source: the NCSC’s statement, https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
 
 ## X (280 characters or fewer, link included)
-ChatGPT’s dots have reached UK Plus users. A dot keeps working after you close the chat, flagging a price rise or a diary clash. It waits for your OK before sending an email or buying anything. You need to be 18+.
-https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
+AI helped find a theoretical attack on the newest encryption standards. The UK’s National Cyber Security Centre says it doesn’t threaten them and its advice hasn’t changed. Your job: keep installing updates. https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-ChatGPT’s dots now reach Plus subscribers in the UK, OpenAI announced on 2 December.
+Anthropic, the company behind Claude, published four cryptography papers on 30 November. Frontier AI found a theoretical attack on the maths behind the newest encryption standards.
 
-A dot is an assistant that keeps working after you close the chat. OpenAI’s examples: flagging a price rise or catching a clash in your diary.
+The UK’s National Cyber Security Centre says the research “does not represent a threat” to those standards, and its advice hasn’t changed.
 
-It drafts emails and waits for your approval before sending. You approve every purchase. You need to be 18 or over.
+For you: install updates for your devices and apps as soon as they’re available.
 
-Plain-English rundown:
-https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
+https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-ChatGPT’s dots have arrived for UK Plus subscribers.
+Heard AI has “broken encryption”? Here’s the UK view.
 
-A dot is an assistant that carries on after you close the chat. OpenAI says it can flag a price rise or catch a clash in your diary.
+On 30 November, Anthropic, the company behind Claude, published four papers on cryptography. Frontier AI found a theoretical attack on the maths behind the newest encryption standards.
 
-You keep the final say. It drafts emails and waits for your approval, and you approve every purchase. A new Activity view shows what it’s working on.
+The UK’s National Cyber Security Centre says the research “does not represent a threat” to those standards. Turning it into a real attack would take “enormous” resources.
 
-You need to be 18 or over. Find yours at chatgpt.com/dots or in the ChatGPT app.
+Your part: turn on automatic updates on your phone, tablet and laptop.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: OpenAI, 2 Dec 2026.
+Source: National Cyber Security Centre, 1 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-ChatGPT’s dots now reach Plus subscribers in the UK. OpenAI announced the change on 2 December, alongside Pro, Business Standard and Business Premium plans in the UK, EEA and Switzerland.
+On 30 November, Anthropic, the company behind Claude, published four papers on cryptography. Frontier AI found a theoretical attack on the maths behind the newest “post-quantum” encryption standards.
 
-A dot keeps working between your chats. OpenAI’s examples include flagging a price increase or catching a clash in your diary. You can reach it in ChatGPT or Slack, or call it through Apple CarPlay.
+The UK’s National Cyber Security Centre says the research “does not represent a threat” to those standards. Eight tech firms, including Apple, Google and Microsoft, have backed US guidance urging organisations to move to the new standards faster.
 
-It waits for your approval before sending an email, and you approve every purchase. Start with one small job, like watching a renewal price, before you hand over your inbox.
+Run a business? Ask your IT provider how they’re preparing. The NCSC points to 2031 for high-priority systems. Everyone else: install updates as soon as they’re available.
 
-Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-03-chatgpt-dots-plus-uk
-Source: OpenAI, 2 Dec 2026.
+https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-ChatGPT dots reach UK Plus users
-It works on after you close the chat
-You approve emails and purchases
+AI finds a theory-only encryption attack
+UK cyber agency: no threat
+Your job: keep installing updates
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #ChatGPT #OpenAI
+#AI #AInews #CyberSecurity #Encryption
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

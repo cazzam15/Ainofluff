@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "slug": "ncsc-ai-encryption-research-no-threat",
+  "company": "National Cyber Security Centre",
+  "headline": "UK cyber agency says AI encryption discovery doesn’t threaten new security standards",
+  "summary": "AI helped find a theoretical attack on the maths behind the newest encryption standards. The UK’s National Cyber Security Centre says it poses no threat to them, and its advice hasn’t changed.",
+  "body": [
+    "Late on Monday 30 November, Anthropic, the company behind Claude, published four papers on cryptography, the maths that keeps information private online. The National Cyber Security Centre (NCSC) says the papers describe discoveries made by frontier AI, including a theoretical advance against a maths problem behind “post-quantum” encryption, the new standards designed to hold up against quantum computers.",
+    "On 1 December the NCSC’s Chief Technology Officer, Ollie Whitehouse, said the research “does not represent a threat” to the standardised post-quantum algorithms, known as ML-KEM and ML-DSA. The attack stays on paper. In his words, “the resources needed to turn this into a practical cryptographic attack are enormous.”",
+    "A day later, eight tech firms (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle) put out a joint statement backing US government guidance that urges organisations to move to the new standards faster. The NCSC told UK organisations its advice hasn’t changed: keep preparing, with a focus on 2031 for moving the most important systems.",
+    "Neither statement asks the public to do anything. The NCSC’s everyday advice still stands: install updates for your devices and apps as soon as they’re available."
+  ],
+  "do_this": [
+    "Turn on automatic updates on your phone, tablet and laptop, as the NCSC recommends.",
+    "Run a business? Ask your IT provider how they’re preparing for post-quantum encryption. The NCSC points to 2031 for high-priority systems.",
+    "See a post claiming AI has broken online security? Check the NCSC website before you believe it or share it."
+  ],
+  "source_url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "source_name": "the NCSC’s statement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/install-the-latest-software-and-app-updates",
+    "https://www.ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography"
+  ]
+}
