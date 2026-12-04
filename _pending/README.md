@@ -25,6 +25,17 @@ suits. Posts whose time has passed move to the next free day at 19:00.
 To take a story down, delete its `<article>` from `news.html`, its `<item>` from
 `feed.xml`, and the homepage block if it's today's, then commit and push.
 
+## Daily Instagram image
+
+Instagram needs an image, so on publishing days the news routine also writes
+`daily-graphics/<date>.json`. The GitHub Action `render-daily-graphic.yml` renders it with
+`graphics-kit` to `social/<date>-<slug>.png` and commits it. `social/ainofluff-today.txt`
+links to that PNG (`Image:` and `Image alt text:` lines). To render one by hand:
+
+```
+python3 _pending/graphics-kit/render.py --brief _pending/daily-graphics/<date>.json social/<date>-<slug>.png
+```
+
 ## The flow: hold → approve → Publer
 
 1. **Hold.** The news routine (cloud, Mondays 07:00 UTC) researches AI news,
