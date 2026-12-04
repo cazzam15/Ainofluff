@@ -67,6 +67,7 @@ newest first, with real characters (£, curly quotes) and no em dashes:
           </div>
           <div class="build-side">
             <span class="status">Rolling out now</span>
+            <span class="uk">UK: not stated by Company</span>
             <a href="https://original-source" class="build-link" target="_blank" rel="noopener">Company's announcement ↗</a>
           </div>
         </li>
@@ -75,12 +76,18 @@ newest first, with real characters (£, curly quotes) and no em dashes:
     </section>
 ```
 
-Status labels, pick one per entry:
-- `<span class="status">` for anything a UK business can use now or soon: "Available now",
-  "Rolling out now", "Free on every plan", or a short price such as "£5 a month".
-- `<span class="status no">Not in the UK yet</span>` when the source excludes the UK.
+Status labels, pick one per entry. The badge says how it's being released, never whether the
+UK gets it:
+- `<span class="status">` for "Available now", "Rolling out now", "Free on every plan", a short
+  price such as "£5 a month", or where it's live ("Live in the US and Canada").
 - `<span class="status warn">Action needed</span>` for retirements, deadlines and changes
   that break something.
+
+UK line, one per entry, straight after the badge. Use only what the source says:
+- `<span class="uk">UK: available</span>` when the source names the UK or says every country.
+- `<span class="uk">UK: not stated by Company</span>` when the source doesn't say.
+- `<span class="uk no">UK: not yet (US only)</span>` when the source leaves the UK out.
+Leave the UK line off "Action needed" entries for changes that apply to every account.
 
 Each entry has exactly one `build-link`, pointing to the original source. Don't link to a URL
 that's already on `tools.html`.
