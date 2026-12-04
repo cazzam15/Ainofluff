@@ -110,8 +110,24 @@ bot never reposts an old story. At 07:30 UK the Conductor routine copies this fi
 the AI Hub note `ainofluff-today` and tells the social bots (cora, grok). You don't need
 any Hub tools.
 
-1. On a publishing day, write the file (plain text, UTF-8, no em dashes) and stage it with
-   the rest of the commit in Step 4 (it's under `social/`):
+1. On a publishing day, first write the Instagram graphic brief to
+   `_pending/daily-graphics/<today>.json` (Instagram can't post without an image; Caroline,
+   4 Dec 2026). Use only facts from the published story:
+
+   ```json
+   {
+     "image": "social/<today>-<slug>.png",
+     "headline": "under 40 characters",
+     "highlight": "a word or phrase copied exactly from the headline",
+     "lines": ["2 or 3 lines, under 40 characters each"],
+     "source": "Source: <publisher>, <Mon yyyy>",
+     "alt_text": "The headline \"...\" above \"<line 1>\" and \"<line 2>\"."
+   }
+   ```
+
+   Don't render it: a GitHub Action renders the PNG to the `image` path a minute after you
+   push. Then write the file (plain text, UTF-8, no em dashes). Stage both with the rest of
+   the commit in Step 4 (they're under `social/` and `_pending/`):
 
    ```
    # AInofluff today: <d Month yyyy>
@@ -124,6 +140,8 @@ any Hub tools.
    Link: https://www.ainofluff.co.uk/news.html#n-<today>-<slug>
    Summary: <summary>
    Source: <source_name>, <source_url>
+   Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/<today>-<slug>.png
+   Image alt text: <alt_text from the brief>
 
    ## X (280 characters or fewer, link included)
    <post>
@@ -166,4 +184,5 @@ Finish with:
 - if the run was skipped, why, first
 - the headline and the source URL
 - whether `social/ainofluff-today.txt` was written and pushed, and its status
+- whether `_pending/daily-graphics/<today>.json` was written and pushed
 - stories you considered and dropped, and why

@@ -2,6 +2,11 @@
 """Render a queued post's graphic brief to _pending/graphics/<id>.png (1080x1350).
 
 Usage: python3 _pending/graphics-kit/render.py <post-id>
+       python3 _pending/graphics-kit/render.py --brief <brief.json> <out.png>
+
+The --brief form renders a standalone brief file (same fields, plus optional "image" and
+"alt_text", which are ignored here). The daily-graphic workflow uses it for the image in
+social/ainofluff-today.txt.
 
 Reads the post's "graphic" field from _pending/social-queue.json:
   {"headline": "...", "highlight": "part of headline shown in teal (optional)",
@@ -58,19 +63,13 @@ def screenshot(page, out):
         b.close()
 
 
-def main():
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    post_id = sys.argv[1]
-    post = next((p for p in json.loads(QUEUE.read_text()) if p.get("id") == post_id), None)
-    if not post:
-        sys.exit(f"No post with id {post_id!r} in {QUEUE}")
-    g = post.get("graphic") or {}
+def check_brief(g):
     if not g.get("headline") or not 2 <= len(g.get("lines", [])) <= 3 or not g.get("source"):
         sys.exit("graphic needs a headline, 2-3 lines and a source")
 
-    OUT_DIR.mkdir(exist_ok=True)
-    out = OUT_DIR / f"{post_id}.png"
+
+def render(g, out):
+    out.parent.mkdir(parents=True, exist_ok=True)
     # The page must sit next to template.html so the relative font paths resolve.
     with tempfile.NamedTemporaryFile("w", suffix=".html", dir=KIT, delete=False) as f:
         f.write(build_html(g))
@@ -82,7 +81,24 @@ def main():
     size = struct.unpack(">II", out.read_bytes()[16:24])
     if size != (W, H):
         sys.exit(f"{out} is {size[0]}x{size[1]}, expected {W}x{H}")
-    print(f"Wrote {out.relative_to(PENDING.parent)}")
+    print(f"Wrote {out}")
+
+
+def main():
+    if len(sys.argv) == 4 and sys.argv[1] == "--brief":
+        g = json.loads(Path(sys.argv[2]).read_text())
+        check_brief(g)
+        render(g, Path(sys.argv[3]).resolve())
+        return
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    post_id = sys.argv[1]
+    post = next((p for p in json.loads(QUEUE.read_text()) if p.get("id") == post_id), None)
+    if not post:
+        sys.exit(f"No post with id {post_id!r} in {QUEUE}")
+    g = post.get("graphic") or {}
+    check_brief(g)
+    render(g, OUT_DIR / f"{post_id}.png")
 
 
 if __name__ == "__main__":

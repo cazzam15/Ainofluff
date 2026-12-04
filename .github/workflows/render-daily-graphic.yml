@@ -1,0 +1,52 @@
+name: Render daily graphic
+# The daily news routine writes a brief to _pending/daily-graphics/<date>.json.
+# This renders it to the PNG named in its "image" field (under social/) and commits it,
+# so the Instagram post in social/ainofluff-today.txt has an image. The cloud routine
+# has no browser; GitHub's runners have Chrome.
+on:
+  push:
+    paths:
+      - "_pending/daily-graphics/*.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-daily-graphic-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'cazzam15/Ainofluff'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - name: Render briefs that have no image yet
+        run: |
+          python3 << 'PY'
+          import json, re, subprocess, sys
+          from pathlib import Path
+          for brief in sorted(Path("_pending/daily-graphics").glob("*.json")):
+              g = json.loads(brief.read_text())
+              image = g.get("image", "")
+              if not re.fullmatch(r"social/[a-z0-9-]+\.png", image):
+                  sys.exit(f"{brief}: image must look like social/<date>-<slug>.png, got {image!r}")
+              if Path(image).exists():
+                  continue
+              subprocess.run([sys.executable, "_pending/graphics-kit/render.py", "--brief", str(brief), image], check=True)
+          PY
+      - name: Commit new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add social/*.png
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "Render daily graphic"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
