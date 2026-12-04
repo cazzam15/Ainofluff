@@ -44,7 +44,7 @@ Run a business? Ask your IT provider how they’re preparing. The NCSC points to
 https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-AI finds a theory-only encryption attack
+AI finds theory-only encryption attack
 UK cyber agency: no threat
 Your job: keep installing updates
 
