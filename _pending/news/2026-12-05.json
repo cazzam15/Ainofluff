@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "slug": "google-translate-live-headphones-faster",
+  "company": "Google",
+  "headline": "Google Translate’s live headphone translation gets faster with a new AI model",
+  "summary": "Google says its new Gemini 4 Live Translate model cuts the wait for live speech translation in the Translate app to under two seconds. It works with any headphones, and UK users have had the feature since March.",
+  "body": [
+    "On 2 December Google launched two new AI voice models, Gemini 4 Live and Gemini 4 Live Translate. The second one powers live translate in the Google Translate app on Android and iPhone, which Google says now runs on it worldwide.",
+    "Live translate lets you hear someone speaking another language translated in real time. Google says the new model cuts the wait from over three seconds to under two, across more than 70 languages. It works with any headphones.",
+    "UK users already have the feature. Google brought live translate with headphones to the UK, France, Germany, Italy, Japan, Spain and Thailand in March, on both iPhone and Android.",
+    "The other model, Gemini 4 Live, makes voice chats in Gemini Live, inside the Gemini app, more than three times faster, Google says."
+  ],
+  "do_this": [
+    "On Android, update the Google Translate app, connect your headphones, then tap live translate at the bottom of the screen.",
+    "Pick Listening mode to hear a speaker translated as they talk, or Conversation mode to take turns with someone.",
+    "Going abroad soon? Try it at home first, so you know how it works before you need it."
+  ],
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "source_name": "Google’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://blog.google/products-and-platforms/products/translate/live-translate-with-headphones/",
+    "https://support.google.com/translate/answer/6142474/?hl=en"
+  ]
+}

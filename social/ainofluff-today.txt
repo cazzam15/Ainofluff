@@ -1,55 +1,55 @@
-# AInofluff today: 4 December 2026
-Date: 2026-12-04
+# AInofluff today: 5 December 2026
+Date: 2026-12-05
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: UK cyber agency says AI encryption discovery doesn’t threaten new security standards
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
-Summary: AI helped find a theoretical attack on the maths behind the newest encryption standards. The UK’s National Cyber Security Centre says it poses no threat to them, and its advice hasn’t changed.
-Source: the NCSC’s statement, https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
+Headline: Google Translate’s live headphone translation gets faster with a new AI model
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
+Summary: Google says its new Gemini 4 Live Translate model cuts the wait for live speech translation in the Translate app to under two seconds. It works with any headphones, and UK users have had the feature since March.
+Source: Google’s announcement, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-05-google-translate-live-headphones-faster.png
+Image alt text: The headline "Live translation, now faster" above "Google Translate, any headphones" and "Wait cut to under two seconds".
 
 ## X (280 characters or fewer, link included)
-AI helped find a theoretical attack on the newest encryption standards. The UK’s National Cyber Security Centre says it doesn’t threaten them and its advice hasn’t changed. Your job: keep installing updates. https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
+Google Translate’s live translation through your headphones just got faster. Google says its new AI model cuts the wait to under two seconds, across 70+ languages. UK users have had the feature since March. https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Anthropic, the company behind Claude, published four cryptography papers on 30 November. Frontier AI found a theoretical attack on the maths behind the newest encryption standards.
+Google Translate’s live translation just got quicker.
 
-The UK’s National Cyber Security Centre says the research “does not represent a threat” to those standards, and its advice hasn’t changed.
+Google’s new Gemini 4 Live Translate model, launched on 2 December, cuts the wait from over three seconds to under two, across more than 70 languages. It works with any headphones, on Android and iPhone.
 
-For you: install updates for your devices and apps as soon as they’re available.
+UK users have had live translate with headphones since March.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
+https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Heard AI has “broken encryption”? Here’s the UK view.
+Someone speaks Spanish. You hear English in your headphones, in under two seconds.
 
-On 30 November, Anthropic, the company behind Claude, published four papers on cryptography. Frontier AI found a theoretical attack on the maths behind the newest encryption standards.
+That’s Google’s claim for its new Gemini 4 Live Translate model, launched on 2 December. It powers live translate in the Google Translate app on Android and iPhone, across more than 70 languages. Any headphones work.
 
-The UK’s National Cyber Security Centre says the research “does not represent a threat” to those standards. Turning it into a real attack would take “enormous” resources.
+UK users have had the feature since March. The wait used to run over three seconds.
 
-Your part: turn on automatic updates on your phone, tablet and laptop.
+On Android: connect your headphones, open Translate and tap live translate at the bottom of the screen.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: National Cyber Security Centre, 1 Dec 2026.
+Source: Google, 2 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-On 30 November, Anthropic, the company behind Claude, published four papers on cryptography. Frontier AI found a theoretical attack on the maths behind the newest “post-quantum” encryption standards.
+Google has launched Gemini 4 Live Translate, a new AI model behind live translate in the Google Translate app. Google says it cuts the wait for live speech translation from over three seconds to under two, across more than 70 languages. It works with any headphones, on Android and iPhone.
 
-The UK’s National Cyber Security Centre says the research “does not represent a threat” to those standards. Eight tech firms, including Apple, Google and Microsoft, have backed US guidance urging organisations to move to the new standards faster.
+UK users have had live translate with headphones since March. Try it at home before your next trip abroad, so you know how it works before you need it.
 
-Run a business? Ask your IT provider how they’re preparing. The NCSC points to 2031 for high-priority systems. Everyone else: install updates as soon as they’re available.
-
-https://www.ainofluff.co.uk/news.html#n-2026-12-04-ncsc-ai-encryption-research-no-threat
+https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-AI finds theory-only encryption attack
-UK cyber agency: no threat
-Your job: keep installing updates
+Live translation in your headphones
+Google says: under two seconds now
+Works in the UK, any headphones
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #CyberSecurity #Encryption
+#AI #AInews #GoogleTranslate #Travel
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
