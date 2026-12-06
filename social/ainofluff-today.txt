@@ -1,55 +1,58 @@
-# AInofluff today: 5 December 2026
-Date: 2026-12-05
+# AInofluff today: 6 December 2026
+Date: 2026-12-06
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Google Translate’s live headphone translation gets faster with a new AI model
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
-Summary: Google says its new Gemini 4 Live Translate model cuts the wait for live speech translation in the Translate app to under two seconds. It works with any headphones, and UK users have had the feature since March.
-Source: Google’s announcement, https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-05-google-translate-live-headphones-faster.png
-Image alt text: The headline "Live translation, now faster" above "Google Translate, any headphones" and "Wait cut to under two seconds".
+Headline: MI6 chief warns of AI-driven cyber disruption and tells everyone to follow NCSC advice
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-06-mi6-chief-ai-cyber-disruption-follow-ncsc
+Summary: In a speech on 5 December, MI6 chief Blaise Metreweli said we should expect “a period of broad, complex cyber disruption ahead” as AI finds security flaws. She urged businesses and individuals in the UK to follow NCSC guidance.
+Source: the speech transcript on GOV.UK, https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-06-mi6-chief-ai-cyber-disruption-follow-ncsc.png
+Image alt text: The headline "MI6 chief: expect cyber disruption" above "AI is finding security holes" and "Her advice: follow the NCSC".
 
 ## X (280 characters or fewer, link included)
-Google Translate’s live translation through your headphones just got faster. Google says its new AI model cuts the wait to under two seconds, across 70+ languages. UK users have had the feature since March. https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
+MI6 chief Blaise Metreweli: “We should expect a period of broad, complex cyber disruption ahead,” as AI finds security holes. Her advice to everyone in the UK: follow NCSC guidance. Update your devices, back up, switch on 2-step verification. https://www.ainofluff.co.uk/news.html#n-2026-12-06-mi6-chief-ai-cyber-disruption-follow-ncsc
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Google Translate’s live translation just got quicker.
+The head of MI6 says defenders are racing to patch security holes that AI has found.
 
-Google’s new Gemini 4 Live Translate model, launched on 2 December, cuts the wait from over three seconds to under two, across more than 70 languages. It works with any headphones, on Android and iPhone.
+“We should expect a period of broad, complex cyber disruption ahead,” Blaise Metreweli said in Doha on 5 December. Her advice to states, businesses and individuals: in the UK, follow the NCSC.
 
-UK users have had live translate with headphones since March.
+Start with your email: a passkey, or a strong password plus two-step verification.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
+https://www.ainofluff.co.uk/news.html#n-2026-12-06-mi6-chief-ai-cyber-disruption-follow-ncsc
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Someone speaks Spanish. You hear English in your headphones, in under two seconds.
+The head of MI6 has a message for you, as well as for governments.
 
-That’s Google’s claim for its new Gemini 4 Live Translate model, launched on 2 December. It powers live translate in the Google Translate app on Android and iPhone, across more than 70 languages. Any headphones work.
+Speaking in Doha on 5 December, Blaise Metreweli said defenders are racing to patch security holes that AI has found. “We should expect a period of broad, complex cyber disruption ahead.”
 
-UK users have had the feature since March. The wait used to run over three seconds.
+Her advice: in the UK, follow the NCSC.
 
-On Android: connect your headphones, open Translate and tap live translate at the bottom of the screen.
+Three things to do this weekend:
+Secure your email with a passkey, or a strong password and two-step verification.
+Turn on automatic updates.
+Back up your photos and files.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Google, 2 Dec 2026.
+Source: GOV.UK, 5 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Google has launched Gemini 4 Live Translate, a new AI model behind live translate in the Google Translate app. Google says it cuts the wait for live speech translation from over three seconds to under two, across more than 70 languages. It works with any headphones, on Android and iPhone.
+MI6 chief Blaise Metreweli warned on 5 December that we should expect “a period of broad, complex cyber disruption ahead”, as defenders race to patch security holes found by AI. She told states, businesses and individuals to follow national cyber security guidance. In the UK, that means the NCSC.
 
-UK users have had live translate with headphones since March. Try it at home before your next trip abroad, so you know how it works before you need it.
+For your business or household: secure email first with a passkey or two-step verification, turn on automatic updates, and keep a recent backup.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-05-google-translate-live-headphones-faster
+https://www.ainofluff.co.uk/news.html#n-2026-12-06-mi6-chief-ai-cyber-disruption-follow-ncsc
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Live translation in your headphones
-Google says: under two seconds now
-Works in the UK, any headphones
+MI6 chief: cyber disruption ahead
+AI is finding security holes
+Update, back up, switch on 2SV
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #GoogleTranslate #Travel
+#AI #AInews #CyberSecurity #NCSC
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

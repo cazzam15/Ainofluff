@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "slug": "mi6-chief-ai-cyber-disruption-follow-ncsc",
+  "company": "MI6 (Secret Intelligence Service)",
+  "headline": "MI6 chief warns of AI-driven cyber disruption and tells everyone to follow NCSC advice",
+  "summary": "In a speech on 5 December, MI6 chief Blaise Metreweli said we should expect “a period of broad, complex cyber disruption ahead” as AI finds security flaws. She urged businesses and individuals in the UK to follow NCSC guidance.",
+  "body": [
+    "Blaise Metreweli, head of MI6, spoke at the Doha Forum in Qatar on 5 December. She said defenders are racing to patch security holes that AI has found, before attackers can exploit them.",
+    "“We should expect a period of broad, complex cyber disruption ahead,” she said. Her advice applied to states, businesses and individuals alike: “please follow your national cyber security guidance - in the UK, it’s the NCSC.”",
+    "She also asked AI developers for three things: give independent testers access to new models before release, prioritise defenders, and keep a human at the decision point. She pointed out that the UK’s AI Security Institute gets £80 million a year, against over £2 trillion spent on AI worldwide.",
+    "On China, she said the UK and China can agree on crisis hotlines and incident reporting, and that humans, not algorithms, must stay in control."
+  ],
+  "do_this": [
+    "Secure your email first. Use a passkey if one is offered, or a strong, unique password with two-step verification switched on.",
+    "Turn on automatic updates on your phone, laptop and apps, and install updates as soon as they arrive.",
+    "Back up your important files and photos now, and check your account recovery details are up to date."
+  ],
+  "source_url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+  "source_name": "the speech transcript on GOV.UK",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "https://www.ncsc.gov.uk/cyberaware/home"
+  ]
+}
