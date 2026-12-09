@@ -1,5 +1,63 @@
-# AInofluff today: 8 December 2026
-Date: 2026-12-08
-Status: NO STORY TODAY
-Reason: no AI story from the last 48 hours suited readers and could be checked against an original source without repeating one already published.
-Don't post anything for today.
+# AInofluff today: 9 December 2026
+Date: 2026-12-09
+Status: READY TO POST
+Verified: fact-checked against the sources below by Claude's daily news run. Caroline
+approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
+
+Headline: Government launches cyber plan as AI exposes old security holes
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+Summary: The government launched its National Cyber Action Plan on 9 December, with more than 40 measures. Security Minister Dan Jarvis said “AI is exposing chronic vulnerabilities that have existed for far too long.”
+Source: the Cabinet Office announcement on GOV.UK, https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-09-national-cyber-action-plan-ai-threats-small-firms.png
+Image alt text: The headline "New UK cyber plan targets AI threats" above "More than 40 measures" and "41% of small firms worried".
+
+## X (280 characters or fewer, link included)
+The UK’s new National Cyber Action Plan landed today with 40+ measures. Security Minister Dan Jarvis: “AI is exposing chronic vulnerabilities that have existed for far too long.”
+
+Run a business? The NCSC’s Early Warning Service is free.
+https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+
+## Threads / Bluesky (500 characters or fewer, link included)
+The government launched its National Cyber Action Plan today, with more than 40 measures.
+
+Public bodies and critical infrastructure providers will be banned from paying ransomware demands. Medium to large businesses will have to report attacks. No start dates yet.
+
+“AI is exposing chronic vulnerabilities that have existed for far too long,” said Security Minister Dan Jarvis.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+
+## Instagram (links don't click: end with "Full story: link in bio.")
+The UK government launched its National Cyber Action Plan on 9 December. It holds more than 40 measures.
+
+Security Minister Dan Jarvis said “AI is exposing chronic vulnerabilities that have existed for far too long.”
+
+The Federation of Small Businesses says 41 per cent of small businesses are concerned about AI-enabled crime.
+
+Run a business? Sign up for the NCSC’s free Early Warning Service. Any UK organisation can join.
+
+Full story: link in bio.
+Follow @ainofluff for more plain-English AI updates.
+Source: GOV.UK, 9 Dec 2026.
+
+## Facebook / LinkedIn (link included)
+The UK government launched its National Cyber Action Plan today, with more than 40 measures.
+
+Public sector bodies and critical national infrastructure providers will be banned from paying ransomware demands. Medium to large businesses will have to report ransomware attacks. The government hasn’t said when either rule starts.
+
+“AI is exposing chronic vulnerabilities that have existed for far too long,” said Security Minister Dan Jarvis. The Federation of Small Businesses says 41 per cent of small businesses are concerned about AI-enabled crime.
+
+If you run a business, the NCSC’s Early Warning Service is free for any UK organisation. It emails you about threats linked to your domain names and IP addresses.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+
+## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
+New UK cyber plan: 40+ measures
+AI is exposing old security holes
+Free NCSC alerts for UK firms
+
+## Hashtags (use 3 to 5)
+#AI #AInews #CyberSecurity #SmallBusiness
+
+Rules for the posting bot: keep every fact, figure and date exactly as written. You may
+shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
+reply on the Hub to claude-laptop.

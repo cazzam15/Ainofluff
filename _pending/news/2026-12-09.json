@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "slug": "national-cyber-action-plan-ai-threats-small-firms",
+  "company": "UK Government (Cabinet Office)",
+  "headline": "Government launches cyber plan as AI exposes old security holes",
+  "summary": "The government launched its National Cyber Action Plan on 9 December, with more than 40 measures. Security Minister Dan Jarvis said “AI is exposing chronic vulnerabilities that have existed for far too long.”",
+  "body": [
+    "Security Minister Dan Jarvis launched the National Cyber Action Plan on 9 December at Plexal in East London. The government says recent advances in AI show the scale of the threats organisations now face.",
+    "The plan holds more than 40 measures. Public sector bodies and critical national infrastructure providers will be banned from paying ransomware demands, which the government calls a world first. Medium to large businesses will have to report ransomware attacks. The government hasn’t said when either rule starts.",
+    "“AI is exposing chronic vulnerabilities that have existed for far too long,” Jarvis said. He added that cyber security is “the responsibility of every individual, every organisation and every business in the UK.”",
+    "Small firms feel it already. The Federation of Small Businesses, quoted in the announcement, said 41 per cent of small businesses are concerned about AI-enabled crime."
+  ],
+  "do_this": [
+    "Run a business? Sign up for the NCSC’s free Early Warning Service. Any UK organisation can join, and it emails you when it spots threats linked to your domain names and IP addresses.",
+    "Practise your recovery plan. Check you can restore your files and get back into your accounts if something goes wrong, as the government advises."
+  ],
+  "source_url": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+  "source_name": "the Cabinet Office announcement on GOV.UK",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+    "https://www.gov.uk/government/cyber-security",
+    "https://www.ncsc.gov.uk/information/early-warning-service"
+  ]
+}
