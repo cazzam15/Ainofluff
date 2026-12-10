@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "slug": "gemini-nano-banana-3-edit-one-object",
+  "company": "Google",
+  "headline": "Gemini’s new image tool lets you edit one object and leave the rest alone",
+  "summary": "Google launched Nano Banana 3 in Gemini on 8 December. You can tap any object in a picture and change it without touching the rest, and every Gemini user aged 18 and over gets it.",
+  "body": [
+    "Google launched Nano Banana 3, its new image model, on 8 December, along with a redesigned image space in Gemini at gemini.google.com/images.",
+    "The big change is editing. Gemini can now pick out each object in a picture. Tap one, sketch round it or describe it, then restyle it, resize it or erase it. The rest of the image stays as it was. You can also make pictures with transparent backgrounds for stickers and icons, and save your own colours and fonts as a style to reuse.",
+    "Google says all Gemini users aged 18 and over can use it, with limits that depend on your plan. You can make up to four images at once, or up to 10 on Google AI Pro and Ultra. Google’s announcement doesn’t list any country limits.",
+    "Every image made or edited with Nano Banana 3 carries a hidden SynthID watermark and Content Credentials, so you can check later how it was made."
+  ],
+  "do_this": [
+    "Open gemini.google.com/images, upload a photo and tap one thing in it to change.",
+    "Unsure about a picture? Upload it to the Gemini app and ask how it was made. Gemini checks for Google’s SynthID watermark and Content Credentials."
+  ],
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "source_name": "Google’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://gemini.google/release-notes/"
+  ]
+}

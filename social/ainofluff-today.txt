@@ -1,62 +1,60 @@
-# AInofluff today: 9 December 2026
-Date: 2026-12-09
+# AInofluff today: 10 December 2026
+Date: 2026-12-10
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Government launches cyber plan as AI exposes old security holes
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
-Summary: The government launched its National Cyber Action Plan on 9 December, with more than 40 measures. Security Minister Dan Jarvis said “AI is exposing chronic vulnerabilities that have existed for far too long.”
-Source: the Cabinet Office announcement on GOV.UK, https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-09-national-cyber-action-plan-ai-threats-small-firms.png
-Image alt text: The headline "New UK cyber plan targets AI threats" above "More than 40 measures" and "41% of small firms worried".
+Headline: Gemini’s new image tool lets you edit one object and leave the rest alone
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
+Summary: Google launched Nano Banana 3 in Gemini on 8 December. You can tap any object in a picture and change it without touching the rest, and every Gemini user aged 18 and over gets it.
+Source: Google’s announcement, https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-10-gemini-nano-banana-3-edit-one-object.png
+Image alt text: The headline "Edit one thing in a photo with Gemini" above "Tap an object, change only that" and "For all Gemini users aged 18+".
 
 ## X (280 characters or fewer, link included)
-The UK’s new National Cyber Action Plan landed today with 40+ measures. Security Minister Dan Jarvis: “AI is exposing chronic vulnerabilities that have existed for far too long.”
+Google’s Nano Banana 3 is in Gemini. Tap one object in a picture, then restyle, resize or erase it. The rest stays put.
 
-Run a business? The NCSC’s Early Warning Service is free.
-https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+All Gemini users aged 18 and over can use it, with limits by plan.
+https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-The government launched its National Cyber Action Plan today, with more than 40 measures.
+Google launched Nano Banana 3 in Gemini on 8 December.
 
-Public bodies and critical infrastructure providers will be banned from paying ransomware demands. Medium to large businesses will have to report attacks. No start dates yet.
+Tap, sketch round or describe any object in a picture, then restyle, resize or erase it. Everything else stays as it was. You can also make transparent backgrounds for stickers and icons.
 
-“AI is exposing chronic vulnerabilities that have existed for far too long,” said Security Minister Dan Jarvis.
+All Gemini users aged 18 and over can use it. Limits depend on your plan.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-The UK government launched its National Cyber Action Plan on 9 December. It holds more than 40 measures.
+Google launched Nano Banana 3 in Gemini on 8 December.
 
-Security Minister Dan Jarvis said “AI is exposing chronic vulnerabilities that have existed for far too long.”
+Tap one object in a picture and restyle, resize or erase it. The rest of the image stays as it was.
 
-The Federation of Small Businesses says 41 per cent of small businesses are concerned about AI-enabled crime.
+All Gemini users aged 18 and over can use it, with limits that depend on your plan. Google AI Pro and Ultra subscribers can make up to 10 images at once.
 
-Run a business? Sign up for the NCSC’s free Early Warning Service. Any UK organisation can join.
+Every image carries a hidden SynthID watermark and Content Credentials.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: GOV.UK, 9 Dec 2026.
+Source: Google, 8 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-The UK government launched its National Cyber Action Plan today, with more than 40 measures.
+Google launched Nano Banana 3, its new image model, in Gemini on 8 December.
 
-Public sector bodies and critical national infrastructure providers will be banned from paying ransomware demands. Medium to large businesses will have to report ransomware attacks. The government hasn’t said when either rule starts.
+Gemini now picks out each object in a picture. Tap one, sketch round it or describe it, then restyle, resize or erase it. The rest of the image stays as it was. Small businesses can make transparent backgrounds for stickers and icons, and save their own colours and fonts as a reusable style.
 
-“AI is exposing chronic vulnerabilities that have existed for far too long,” said Security Minister Dan Jarvis. The Federation of Small Businesses says 41 per cent of small businesses are concerned about AI-enabled crime.
+All Gemini users aged 18 and over can use it, with limits that depend on your plan. Try it at gemini.google.com/images.
 
-If you run a business, the NCSC’s Early Warning Service is free for any UK organisation. It emails you about threats linked to your domain names and IP addresses.
-
-https://www.ainofluff.co.uk/news.html#n-2026-12-09-national-cyber-action-plan-ai-threats-small-firms
+https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-New UK cyber plan: 40+ measures
-AI is exposing old security holes
-Free NCSC alerts for UK firms
+Gemini can now edit one object
+Tap it, change it, keep the rest
+All Gemini users aged 18+
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #CyberSecurity #SmallBusiness
+#AI #AInews #Gemini #GoogleAI
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
