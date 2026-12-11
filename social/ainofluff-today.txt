@@ -1,60 +1,64 @@
-# AInofluff today: 10 December 2026
-Date: 2026-12-10
+# AInofluff today: 11 December 2026
+Date: 2026-12-11
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Gemini’s new image tool lets you edit one object and leave the rest alone
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
-Summary: Google launched Nano Banana 3 in Gemini on 8 December. You can tap any object in a picture and change it without touching the rest, and every Gemini user aged 18 and over gets it.
-Source: Google’s announcement, https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-10-gemini-nano-banana-3-edit-one-object.png
-Image alt text: The headline "Edit one thing in a photo with Gemini" above "Tap an object, change only that" and "For all Gemini users aged 18+".
+Headline: ChatGPT can now end chats and pause accounts over violent talk
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
+Summary: OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence, end some conversations and pause accounts for 24 hours. Parents with linked teen accounts may get a notification.
+Source: OpenAI’s announcement, https://openai.com/index/violence-interventions-in-chatgpt/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-11-chatgpt-violence-warnings-account-pauses.png
+Image alt text: The headline "ChatGPT can now pause accounts" above "Warnings if a chat fixates on violence" and "24-hour pause if it carries on".
 
 ## X (280 characters or fewer, link included)
-Google’s Nano Banana 3 is in Gemini. Tap one object in a picture, then restyle, resize or erase it. The rest stays put.
+ChatGPT will now warn people who seem fixated on violence, end some chats and pause accounts for 24 hours if it carries on.
 
-All Gemini users aged 18 and over can use it, with limits by plan.
-https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
+Parents with linked teen accounts may get a notification. OpenAI hasn’t said which countries get it first.
+https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Google launched Nano Banana 3 in Gemini on 8 December.
+OpenAI announced new safety steps for ChatGPT on 9 December.
 
-Tap, sketch round or describe any object in a picture, then restyle, resize or erase it. Everything else stays as it was. You can also make transparent backgrounds for stickers and icons.
+If someone seems fixated on violence, ChatGPT shows a warning. It can end a chat that raises safety concerns and pause the account for 24 hours if this carries on.
 
-All Gemini users aged 18 and over can use it. Limits depend on your plan.
-
-https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
+Talking about violence isn’t, by itself, a reason to end a chat. Parents with linked teen accounts may get a notification. The rollout is gradual, with no countries named.
+https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Google launched Nano Banana 3 in Gemini on 8 December.
+ChatGPT is getting stricter about violent talk.
 
-Tap one object in a picture and restyle, resize or erase it. The rest of the image stays as it was.
+OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence. It can end a chat that raises safety concerns about other people, and you lose access to that conversation.
 
-All Gemini users aged 18 and over can use it, with limits that depend on your plan. Google AI Pro and Ultra subscribers can make up to 10 images at once.
+Keep going across chats and OpenAI may pause your account for 24 hours. The most serious cases can lose the account for good.
 
-Every image carries a hidden SynthID watermark and Content Credentials.
+Talking about violence isn’t, by itself, a reason to end a chat.
+
+Parents with a linked teen account may get a safety notification if their teen’s chat is closed or account paused.
+
+OpenAI is rolling this out gradually and hasn’t said which countries get it first.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Google, 8 Dec 2026.
+Source: OpenAI, 9 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Google launched Nano Banana 3, its new image model, in Gemini on 8 December.
+ChatGPT is getting stricter about violent talk.
 
-Gemini now picks out each object in a picture. Tap one, sketch round it or describe it, then restyle, resize or erase it. The rest of the image stays as it was. Small businesses can make transparent backgrounds for stickers and icons, and save their own colours and fonts as a reusable style.
+OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence, end chats that raise safety concerns about others, and pause accounts for 24 hours if the worrying use carries on. OpenAI says it may refer imminent threats to law enforcement.
 
-All Gemini users aged 18 and over can use it, with limits that depend on your plan. Try it at gemini.google.com/images.
+Got a teenager on ChatGPT? Parents with linked accounts may get a safety notification if their teen’s chat is closed or account paused.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-10-gemini-nano-banana-3-edit-one-object
+The rollout is gradual, and OpenAI hasn’t named any countries yet.
+https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Gemini can now edit one object
-Tap it, change it, keep the rest
-All Gemini users aged 18+
+ChatGPT can now pause your account
+Warnings if a chat fixates on violence
+Linked parents may be notified
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Gemini #GoogleAI
+#AI #AInews #ChatGPT #OnlineSafety
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

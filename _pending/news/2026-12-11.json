@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "slug": "chatgpt-violence-warnings-account-pauses",
+  "company": "OpenAI",
+  "headline": "ChatGPT can now end chats and pause accounts over violent talk",
+  "summary": "OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence, end some conversations and pause accounts for 24 hours. Parents with linked teen accounts may get a notification.",
+  "body": [
+    "OpenAI set out new safety steps for ChatGPT on 9 December. If someone seems fixated on violence, ChatGPT shows an automatic warning. If a conversation raises safety concerns about other people, ChatGPT can end it and explain why. You then lose access to that conversation, and the message points you to crisis support, a professional or someone you trust.",
+    "If the worrying use carries on across conversations, OpenAI may pause the account for 24 hours. The most serious cases can lead to the account being shut down for good, and OpenAI says it may refer imminent threats to the police. OpenAI says talking about violence isn’t, by itself, a reason to end a chat.",
+    "Parents with a linked teen account may get a safety notification if their teen’s conversation is closed or the account is paused over serious violence concerns. For teens, ChatGPT also limits practical information about weapons and security systems.",
+    "OpenAI says the changes are rolling out gradually. It hasn’t said which countries get them first, so UK users may not see them yet. In early testing, accounts with the protections sent 43% fewer messages suggesting a risk of harm to others."
+  ],
+  "do_this": [
+    "If your teen uses ChatGPT, check whether their account is linked to yours. OpenAI only sends these safety notifications to parents with linked accounts.",
+    "If ChatGPT ends a chat and you or someone you know is struggling, take up the crisis support it suggests or talk to someone you trust."
+  ],
+  "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+  "source_name": "OpenAI’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://openai.com/index/",
+    "https://openai.com/index/violence-interventions-in-chatgpt/"
+  ]
+}
