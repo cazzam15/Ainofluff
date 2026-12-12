@@ -1,64 +1,63 @@
-# AInofluff today: 11 December 2026
-Date: 2026-12-11
+# AInofluff today: 12 December 2026
+Date: 2026-12-12
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: ChatGPT can now end chats and pause accounts over violent talk
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
-Summary: OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence, end some conversations and pause accounts for 24 hours. Parents with linked teen accounts may get a notification.
-Source: OpenAI’s announcement, https://openai.com/index/violence-interventions-in-chatgpt/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-11-chatgpt-violence-warnings-account-pauses.png
-Image alt text: The headline "ChatGPT can now pause accounts" above "Warnings if a chat fixates on violence" and "24-hour pause if it carries on".
+Headline: Google warns a live video call no longer proves who you’re talking to
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
+Summary: Google’s latest scam advisory, published on 10 December, says fraud gangs use AI to write romance messages and fake faces and voices on live video calls. It also flags fake helpline numbers, stolen card codes and copycat Christmas shops.
+Source: Google’s fraud and scams advisory, https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-12-google-scam-advisory-video-call-deepfakes.png
+Image alt text: The headline "Video calls can be faked now" above "Scammers swap faces and voices live" and "Never share a bank passcode".
 
 ## X (280 characters or fewer, link included)
-ChatGPT will now warn people who seem fixated on violence, end some chats and pause accounts for 24 hours if it carries on.
+Google’s new scam advisory: fraud gangs now fake faces and voices live on video calls.
 
-Parents with linked teen accounts may get a notification. OpenAI hasn’t said which countries get it first.
-https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
+“A brief live video call is no longer proof that someone is who they claim to be.”
+
+Never share a bank passcode from a text you didn’t expect.
+https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-OpenAI announced new safety steps for ChatGPT on 9 December.
+Google’s latest scam advisory, out on 10 December, says fraud gangs use AI to write romance messages for weeks, then swap in a fake face and cloned voice when you ask for a video call.
 
-If someone seems fixated on violence, ChatGPT shows a warning. It can end a chat that raises safety concerns and pause the account for 24 hours if this carries on.
+It also flags fake helpline numbers on hacked websites and AI-built copycat Christmas shops.
 
-Talking about violence isn’t, by itself, a reason to end a chat. Parents with linked teen accounts may get a notification. The rollout is gradual, with no countries named.
-https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
+Never share a one-time passcode from a text, email or call you didn’t expect.
+https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-ChatGPT is getting stricter about violent talk.
+Google says a brief live video call no longer proves who someone is.
 
-OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence. It can end a chat that raises safety concerns about other people, and you lose access to that conversation.
+Its scam advisory, published on 10 December, says fraud gangs use AI to send personal messages for weeks. Ask for a video call and they swap in a fake face and a cloned voice in real time.
 
-Keep going across chats and OpenAI may pause your account for 24 hours. The most serious cases can lose the account for good.
+Google also warns about fake helpline numbers planted on hacked websites, and AI-built copycat shops selling popular Christmas gifts.
 
-Talking about violence isn’t, by itself, a reason to end a chat.
-
-Parents with a linked teen account may get a safety notification if their teen’s chat is closed or account paused.
-
-OpenAI is rolling this out gradually and hasn’t said which countries get it first.
+Three habits help:
+End the chat if someone you met online pushes you to share your screen or send money.
+Never share a one-time passcode from a text, email or call you didn’t expect.
+Get helpline numbers from the company’s own website or app.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: OpenAI, 9 Dec 2026.
+Source: Google, 10 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-ChatGPT is getting stricter about violent talk.
+Google’s latest scam advisory, published on 10 December, has a line worth remembering: “A brief live video call is no longer proof that someone is who they claim to be.”
 
-OpenAI said on 9 December that ChatGPT will warn people who seem fixated on violence, end chats that raise safety concerns about others, and pause accounts for 24 hours if the worrying use carries on. OpenAI says it may refer imminent threats to law enforcement.
+Fraud gangs use AI to send personal messages for weeks, then fake a face and voice live on camera. Google also flags fake helpline numbers on hacked websites, stolen bank codes used to load your card onto a scammer’s phone, and AI-built copycat Christmas shops.
 
-Got a teenager on ChatGPT? Parents with linked accounts may get a safety notification if their teen’s chat is closed or account paused.
-
-The rollout is gradual, and OpenAI hasn’t named any countries yet.
-https://www.ainofluff.co.uk/news.html#n-2026-12-11-chatgpt-violence-warnings-account-pauses
+Never share a one-time passcode from a message you didn’t expect, and get helpline numbers from the company’s own website or app.
+https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-ChatGPT can now pause your account
-Warnings if a chat fixates on violence
-Linked parents may be notified
+Video calls can be faked now
+Never share a bank passcode
+Find helplines on official sites
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #ChatGPT #OnlineSafety
+#AI #AInews #Scams #Deepfakes #OnlineSafety
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-12",
+  "slug": "google-scam-advisory-video-call-deepfakes",
+  "company": "Google",
+  "headline": "Google warns a live video call no longer proves who you’re talking to",
+  "summary": "Google’s latest scam advisory, published on 10 December, says fraud gangs use AI to write romance messages and fake faces and voices on live video calls. It also flags fake helpline numbers, stolen card codes and copycat Christmas shops.",
+  "body": [
+    "Google published its latest fraud and scams advisory on 10 December. It says scam compounds in Southeast Asia and fraud networks in West Africa used AI in the second half of 2026 to target more people at once. The gangs share access to AI models, feed in details about each victim and send personal messages for weeks. Ask them for a video call and they swap in a fake face and a cloned voice in real time. Google’s verdict: “A brief live video call is no longer proof that someone is who they claim to be.”",
+    "The advisory lists four more tricks. Fake business accounts on messaging apps send urgent texts about unpaid toll fees, with harmful QR codes attached. Scammers plant fake helpline numbers on hacked local government directories, education websites and forums, sometimes inside PDF brochures. Fake postal and toll sites collect card details and the codes your bank sends, then add your card to a scammer’s phone wallet. And for Christmas, scammers use AI to build convincing copycat shops for popular gifts, send fake delivery texts and pose as tax offices.",
+    "Google says it supports enforcement work with the UK’s National Crime Agency, among others. Most of the protections it lists sit inside Android, Google Messages, Gmail, Chrome and Google Wallet. The post doesn’t say which countries get each one."
+  ],
+  "do_this": [
+    "End the chat if someone you met online pushes you to move to an encrypted app, share your screen, or send or invest money.",
+    "Never share a one-time passcode, or type it into a link, if the text, email or call came out of the blue.",
+    "Need a helpline? Get the number from the company’s own website or app, never from a forum or directory."
+  ],
+  "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+  "source_name": "Google’s fraud and scams advisory",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+    "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+  ]
+}
