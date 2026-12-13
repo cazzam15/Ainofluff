@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "slug": "chatgpt-gpt-6-3-astra-video-audio-paid-plans",
+  "company": "OpenAI",
+  "headline": "ChatGPT’s new Astra model can watch your videos and listen to recordings",
+  "summary": "OpenAI started rolling out GPT-6.3 Astra on 11 December to paying ChatGPT users. Drop in a video or audio recording and ask it a question. Free users don’t get it.",
+  "body": [
+    "OpenAI released GPT-6.3 Astra on 11 December, its newest model for longer, harder tasks. It’s rolling out in stages to Plus, Pro, Business, Edu and Enterprise accounts in ChatGPT and in Codex, OpenAI’s coding tool. Free accounts aren’t on the list. OpenAI also says Plus, Pro and Business users get three times as much Astra use as they had with the previous version, GPT-6.2 Astra.",
+    "The headline change: Astra handles sound and video itself. OpenAI’s pitch is simple: drop in a video or audio recording and ask a question about it. Think of a screen recording of a confusing bank app, or a voice note from a supplier. OpenAI warns that the analysis can be incomplete or inaccurate, so check anything that matters.",
+    "You won’t find it in a normal chat. ChatGPT’s release notes say you open Work, the side of ChatGPT built for finishing tasks, and pick GPT-6.3 Astra from the model menu. Audio analysis comes through the ChatGPT desktop app. Older conversations may still show GPT-6.2 Astra.",
+    "OpenAI hasn’t named any countries. Its release notes limit access by plan, not by region, so UK users on a paid plan should see it as the rollout reaches them."
+  ],
+  "do_this": [
+    "On a paid plan? Open Work in ChatGPT and look for GPT-6.3 Astra in the model menu. If it isn’t there yet, the rollout hasn’t reached you.",
+    "Try it on a short video or voice note first, and check its answer against what you saw or heard."
+  ],
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "source_name": "OpenAI’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://openai.com/news/",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ]
+}

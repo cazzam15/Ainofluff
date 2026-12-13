@@ -1,63 +1,58 @@
-# AInofluff today: 12 December 2026
-Date: 2026-12-12
+# AInofluff today: 13 December 2026
+Date: 2026-12-13
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Google warns a live video call no longer proves who you’re talking to
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
-Summary: Google’s latest scam advisory, published on 10 December, says fraud gangs use AI to write romance messages and fake faces and voices on live video calls. It also flags fake helpline numbers, stolen card codes and copycat Christmas shops.
-Source: Google’s fraud and scams advisory, https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-12-google-scam-advisory-video-call-deepfakes.png
-Image alt text: The headline "Video calls can be faked now" above "Scammers swap faces and voices live" and "Never share a bank passcode".
+Headline: ChatGPT’s new Astra model can watch your videos and listen to recordings
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-13-chatgpt-gpt-6-3-astra-video-audio-paid-plans
+Summary: OpenAI started rolling out GPT-6.3 Astra on 11 December to paying ChatGPT users. Drop in a video or audio recording and ask it a question. Free users don’t get it.
+Source: OpenAI’s announcement, https://openai.com/index/introducing-gpt-6-3-astra/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-13-chatgpt-gpt-6-3-astra-video-audio-paid-plans.png
+Image alt text: The headline "ChatGPT can now watch videos" above "New Astra model for paid plans" and "Ask about videos and recordings".
 
 ## X (280 characters or fewer, link included)
-Google’s new scam advisory: fraud gangs now fake faces and voices live on video calls.
-
-“A brief live video call is no longer proof that someone is who they claim to be.”
-
-Never share a bank passcode from a text you didn’t expect.
-https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
+ChatGPT’s new GPT-6.3 Astra model can take a video or audio recording and answer questions about it. It’s rolling out to paid plans from 11 December. Free users don’t get it. Find it under Work in ChatGPT. https://www.ainofluff.co.uk/news.html#n-2026-12-13-chatgpt-gpt-6-3-astra-video-audio-paid-plans
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Google’s latest scam advisory, out on 10 December, says fraud gangs use AI to write romance messages for weeks, then swap in a fake face and cloned voice when you ask for a video call.
+OpenAI started rolling out GPT-6.3 Astra on 11 December to Plus, Pro, Business, Edu and Enterprise users. Free accounts miss out.
 
-It also flags fake helpline numbers on hacked websites and AI-built copycat Christmas shops.
+Drop in a video or audio recording and ask it a question. OpenAI warns the answers can be incomplete or inaccurate, so check anything that matters.
 
-Never share a one-time passcode from a text, email or call you didn’t expect.
-https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
+You’ll find it under Work in ChatGPT, in the model menu, as the rollout reaches you.
+https://www.ainofluff.co.uk/news.html#n-2026-12-13-chatgpt-gpt-6-3-astra-video-audio-paid-plans
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Google says a brief live video call no longer proves who someone is.
+ChatGPT’s newest model can watch your videos and listen to your recordings.
 
-Its scam advisory, published on 10 December, says fraud gangs use AI to send personal messages for weeks. Ask for a video call and they swap in a fake face and a cloned voice in real time.
+OpenAI started rolling out GPT-6.3 Astra on 11 December to Plus, Pro, Business, Edu and Enterprise users. Free accounts don’t get it.
 
-Google also warns about fake helpline numbers planted on hacked websites, and AI-built copycat shops selling popular Christmas gifts.
+Drop in a screen recording or a voice note and ask it a question. OpenAI warns the analysis can be incomplete or inaccurate, so check anything that matters.
 
-Three habits help:
-End the chat if someone you met online pushes you to share your screen or send money.
-Never share a one-time passcode from a text, email or call you didn’t expect.
-Get helpline numbers from the company’s own website or app.
+On a paid plan? Open Work in ChatGPT and look for GPT-6.3 Astra in the model menu.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Google, 10 Dec 2026.
+Source: OpenAI, 11 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Google’s latest scam advisory, published on 10 December, has a line worth remembering: “A brief live video call is no longer proof that someone is who they claim to be.”
+ChatGPT’s newest model can watch your videos and listen to your recordings.
 
-Fraud gangs use AI to send personal messages for weeks, then fake a face and voice live on camera. Google also flags fake helpline numbers on hacked websites, stolen bank codes used to load your card onto a scammer’s phone, and AI-built copycat Christmas shops.
+OpenAI started rolling out GPT-6.3 Astra on 11 December to Plus, Pro, Business, Edu and Enterprise users. Free accounts don’t get it. Plus, Pro and Business users also get three times as much Astra use as before.
 
-Never share a one-time passcode from a message you didn’t expect, and get helpline numbers from the company’s own website or app.
-https://www.ainofluff.co.uk/news.html#n-2026-12-12-google-scam-advisory-video-call-deepfakes
+Drop in a video or audio recording and ask a question about it. OpenAI warns the analysis can be incomplete or inaccurate, so check anything that matters.
+
+You won’t find it in a normal chat. Open Work in ChatGPT and pick GPT-6.3 Astra from the model menu. OpenAI hasn’t named any countries, so UK users on a paid plan should see it as the rollout reaches them.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-13-chatgpt-gpt-6-3-astra-video-audio-paid-plans
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Video calls can be faked now
-Never share a bank passcode
-Find helplines on official sites
+ChatGPT can now watch your videos
+New Astra model, paid plans only
+Find it under Work in ChatGPT
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Scams #Deepfakes #OnlineSafety
+#AI #AInews #ChatGPT #OpenAI
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
