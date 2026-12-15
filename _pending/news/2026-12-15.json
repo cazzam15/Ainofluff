@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-15",
+  "slug": "gemini-agent-free-not-uk-yet",
+  "company": "Google",
+  "headline": "Google’s free Gemini agent runs errands for you, but not in the UK yet",
+  "summary": "Google launched a free Gemini agent on 14 December that sorts your calendar, drafts emails and calls businesses. It starts in the US, Canada, Australia and South Korea, and Google hasn’t said when the UK gets it.",
+  "body": [
+    "Google introduced its new Gemini agent on 14 December. It lives in a new Agent tab in the Gemini app and keeps your questions, plans and errands in one running conversation. Each morning it gives you a rundown of priorities, clashes and key emails. During the day it stays quiet unless something needs you: an unpaid invoice before a late fee, a double booking, an urgent email.",
+    "Hand it a job and it works in the background. It can put dates from your emails into Google Calendar, draft Gmail replies and compare prices across the web. In the US, Canada, Australia and New Zealand it can phone local businesses for you. You confirm important actions, such as sending a message or paying for something, with a voice command or a single tap, and you can watch its progress or take over the screen.",
+    "The agent costs nothing for eligible users aged 18 and over with personal Google accounts. It starts in the US, Canada, Australia and South Korea, on phones, the web, Mac and Windows. Google says it will reach more countries early next year but hasn’t named them. Google also added new task features to Gemini Live, its voice mode, worldwide on the same day, with one exception: they exclude the UK and the EEA for now."
+  ],
+  "do_this": [
+    "Ignore any app, ad or link offering early UK access to the Gemini agent. Google says it will appear as an Agent tab inside the Gemini app itself."
+  ],
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "source_name": "Google’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "https://gemini.google/overview/agent/"
+  ]
+}

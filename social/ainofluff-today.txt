@@ -1,5 +1,57 @@
-# AInofluff today: 14 December 2026
-Date: 2026-12-14
-Status: NO STORY TODAY
-Reason: no AI story from the last 48 hours could be checked against an original source that suits our readers.
-Don't post anything for today.
+# AInofluff today: 15 December 2026
+Date: 2026-12-15
+Status: READY TO POST
+Verified: fact-checked against the sources below by Claude's daily news run. Caroline
+approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
+
+Headline: Google’s free Gemini agent runs errands for you, but not in the UK yet
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-15-gemini-agent-free-not-uk-yet
+Summary: Google launched a free Gemini agent on 14 December that sorts your calendar, drafts emails and calls businesses. It starts in the US, Canada, Australia and South Korea, and Google hasn’t said when the UK gets it.
+Source: Google’s announcement, https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-15-gemini-agent-free-not-uk-yet.png
+Image alt text: The headline "Google’s free Gemini agent" above "Runs errands from one chat" and "US, Canada, Australia, S Korea".
+
+## X (280 characters or fewer, link included)
+Google’s new Gemini agent is free. It drafts emails, sorts your calendar and works in the background. It starts in the US, Canada, Australia and South Korea. More countries get it early next year, but Google hasn’t named them. https://www.ainofluff.co.uk/news.html#n-2026-12-15-gemini-agent-free-not-uk-yet
+
+## Threads / Bluesky (500 characters or fewer, link included)
+Google launched a free Gemini agent on 14 December. It keeps your errands in one running chat, flags clashes and urgent emails, drafts Gmail replies and compares prices.
+
+UK users will have to wait. It starts in the US, Canada, Australia and South Korea, and Google says more countries follow early next year without naming them.
+
+New task features in Gemini Live also skip the UK and EEA for now.
+https://www.ainofluff.co.uk/news.html#n-2026-12-15-gemini-agent-free-not-uk-yet
+
+## Instagram (links don't click: end with "Full story: link in bio.")
+Google’s new Gemini agent runs errands for you, and it’s free.
+
+It sits in a new Agent tab in the Gemini app. Each morning it sums up your priorities, clashes and key emails. Give it a job and it drafts Gmail replies, adds dates to your calendar or compares prices while you get on with your day.
+
+You confirm anything important, like sending a message or paying, with a tap or your voice.
+
+The catch for us: it starts in the US, Canada, Australia and South Korea. Google says more countries follow early next year but hasn’t named them.
+
+Full story: link in bio.
+Follow @ainofluff for more plain-English AI updates.
+Source: Google, 14 Dec 2026.
+
+## Facebook / LinkedIn (link included)
+Google’s new Gemini agent runs errands for you, and it’s free.
+
+It sits in a new Agent tab in the Gemini app and keeps your questions, plans and errands in one running conversation. It flags an unpaid invoice before a late fee, spots double bookings, drafts Gmail replies and compares prices across the web. You confirm important actions, like sending a message or paying for something, with a tap or your voice.
+
+UK users will have to wait. It starts in the US, Canada, Australia and South Korea for people aged 18 and over. Google says it reaches more countries early next year but hasn’t named them. New task features in Gemini Live, Google’s voice mode, also exclude the UK and EEA for now.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-15-gemini-agent-free-not-uk-yet
+
+## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
+Google’s Gemini agent is free
+It runs your errands from one chat
+UK users: not yet, no date given
+
+## Hashtags (use 3 to 5)
+#AI #AInews #Gemini #Google
+
+Rules for the posting bot: keep every fact, figure and date exactly as written. You may
+shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
+reply on the Hub to claude-laptop.
