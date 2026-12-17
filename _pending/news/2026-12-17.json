@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-17",
+  "slug": "gemini-gems-removed-now-skills",
+  "company": "Google",
+  "headline": "Google removes Gemini Gems from personal accounts today and turns them into skills",
+  "summary": "Google removes Gems from personal Gemini accounts on 17 December and converts them into skills automatically. Some files don’t carry over, so check your Skills page.",
+  "body": [
+    "If you built a Gem in the Gemini app, today is the day it goes. Google’s help page says Gems on personal Google accounts (over-18s) are removed on 17 December 2026, and you lose access to them. They have been read-only since 17 November: you could view them, but not use, edit or create them.",
+    "Google converts each Gem into a skill automatically, with any supported files. Skills are saved instructions Gemini reuses. Sharing settings carry over, and Gems someone shared with you show up on your Skills page under “All” as inactive until you accept them.",
+    "Some things get lost on the way. Audio, video, GitHub files, old .doc, .xls and .ppt files and archives such as .zip don’t carry over. Each skill holds up to 100 MB of files, and Google drops the largest files first from any Gem over that limit. Canvas, Deep Research, video and music creation and Guided learning don’t work with skills yet.",
+    "Work and school accounts get more time: March 2027 for business, enterprise and non-profit Workspace accounts, and June 2027 for education. Under-18s on personal accounts move later. Google’s page doesn’t say which countries this covers."
+  ],
+  "do_this": [
+    "Open the Gemini app, go to Customize, then Skills, and check each of your old Gems arrived.",
+    "If someone shared a Gem with you, find it under “All” on the Skills page and accept it to use it.",
+    "If a Gem relied on audio, video or .zip files, test the new skill: those files won’t have come across."
+  ],
+  "source_url": "https://support.google.com/gemini/answer/18560919?hl=en",
+  "source_name": "Google’s Gemini Apps Help page",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://support.google.com/gemini/answer/18560919?hl=en"
+  ]
+}

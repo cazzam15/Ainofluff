@@ -1,54 +1,61 @@
-# AInofluff today: 16 December 2026
-Date: 2026-12-16
+# AInofluff today: 17 December 2026
+Date: 2026-12-17
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: UK watchdog orders Meta to keep rival AI assistants on WhatsApp
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-16-cma-meta-keep-rival-ai-on-whatsapp
-Summary: The UK’s competition watchdog ordered Meta on 14 December to let rival AI agents keep working on WhatsApp while it investigates whether Meta favours its own agent, Muse. Ignoring the order could cost Meta up to 5% of its worldwide turnover.
-Source: the CMA’s announcement, https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-16-cma-meta-keep-rival-ai-on-whatsapp.png
-Image alt text: The headline "Meta told: keep rival AI on WhatsApp" above "UK watchdog order, 14 December" and "Applies while the CMA investigates".
+Headline: Google removes Gemini Gems from personal accounts today and turns them into skills
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-17-gemini-gems-removed-now-skills
+Summary: Google removes Gems from personal Gemini accounts on 17 December and converts them into skills automatically. Some files don’t carry over, so check your Skills page.
+Source: Google’s Gemini Apps Help page, https://support.google.com/gemini/answer/18560919?hl=en
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-17-gemini-gems-removed-now-skills.png
+Image alt text: The headline "Gemini Gems are now skills" above "Removed from personal accounts today" and "Google converts them automatically".
 
 ## X (280 characters or fewer, link included)
-The UK’s competition watchdog has ordered Meta to let rival AI agents keep working on WhatsApp while it investigates whether Meta favours its own agent, Muse. Breaking the order could cost Meta up to 5% of its worldwide turnover. https://www.ainofluff.co.uk/news.html#n-2026-12-16-cma-meta-keep-rival-ai-on-whatsapp
+Built a Gem in Gemini? Google removes Gems from personal accounts today and turns them into skills.
+
+Audio, video and .zip files don't carry over. Check Customize, then Skills.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-17-gemini-gems-removed-now-skills
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-The Competition and Markets Authority ordered Meta on 14 December to let rival AI agents keep working on WhatsApp, on the terms it offered before the CMA opened its investigation on 9 December.
+Built a Gem in the Gemini app? Google removes Gems from personal accounts today, 17 December, and converts each one into a skill.
 
-The CMA wants to know if Meta broke UK competition law by restricting rivals while pushing its own agent, Muse. It hasn’t decided yet.
-https://www.ainofluff.co.uk/news.html#n-2026-12-16-cma-meta-keep-rival-ai-on-whatsapp
+Sharing settings carry over. Audio, video, old Office files and .zip archives don't. Gems shared with you sit under "All" on your Skills page until you accept them.
+
+Work and school accounts move in 2027.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-17-gemini-gems-removed-now-skills
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Meta can’t shut rival AI assistants out of WhatsApp, for now.
+Built a Gem in the Gemini app? Google removes Gems from personal accounts today, 17 December.
 
-The UK’s Competition and Markets Authority ordered Meta on 14 December to let other AI agents keep working on WhatsApp. The CMA said Meta posed an “imminent threat” to remove them.
+Each Gem becomes a skill automatically, with its supported files. Audio, video, GitHub files, old .doc, .xls and .ppt files and .zip archives don't carry over.
 
-The watchdog is investigating whether Meta broke UK competition law by restricting rivals while putting its own agent, Muse, front and centre. It hasn’t decided yet.
+Open Gemini, go to Customize, then Skills, and check your Gems arrived. Gems shared with you sit under "All" until you accept them.
 
-If Meta breaks the order, it could face fines of up to 5% of its worldwide turnover.
+Work and school accounts move in 2027.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Competition and Markets Authority, 14 Dec 2026.
+Source: Google, 17 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Meta can’t shut rival AI assistants out of WhatsApp, for now.
+Built a Gem in the Gemini app? Google removes Gems from personal accounts today, 17 December, and converts each one into a skill.
 
-The UK’s Competition and Markets Authority ordered Meta on 14 December to let other AI agents keep working on WhatsApp, on the same terms it offered just before the CMA opened its investigation on 9 December. The CMA said it acted fast because of Meta’s “imminent threat to remove rival AI agents from WhatsApp.”
+Sharing settings carry over. Audio, video, GitHub files, old .doc, .xls and .ppt files and .zip archives don't. Canvas, Deep Research and Guided learning don't work with skills yet.
 
-The investigation asks whether Meta broke UK competition law by restricting rivals while putting its own agent, Muse, front and centre. The CMA hasn’t decided yet, and it hasn’t named the rival agents. If Meta breaks the order, it could face fines of up to 5% of its worldwide turnover.
+Open Gemini, go to Customize, then Skills, and check your Gems arrived. Workspace business accounts move in March 2027, education accounts in June 2027.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-16-cma-meta-keep-rival-ai-on-whatsapp
+https://www.ainofluff.co.uk/news.html#n-2026-12-17-gemini-gems-removed-now-skills
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Meta told to keep rival AI on WhatsApp
-UK watchdog order, 14 December
-Fines up to 5% of world turnover
+Gemini Gems go today
+They turn into skills
+Check Customize, then Skills
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #WhatsApp #Meta #CMA
+#AI #AInews #Gemini #Google
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
