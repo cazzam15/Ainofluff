@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "slug": "google-search-without-ai-schools-family-link",
+  "company": "Google",
+  "headline": "Google will let schools and parents switch children to Search without AI",
+  "summary": "Google says schools worldwide will soon be able to give pupils a version of Search with no AI Overviews, AI Mode or Lens. Parents will get the same option through Family Link.",
+  "body": [
+    "Google announced on 16 December that school administrators around the world will be able to pick a version of Search for pupils that drops AI Overviews, AI Mode and Lens. The Web, Images, Videos, News and Books tabs stay. Google says this arrives “in the coming months” and gives no firmer date.",
+    "Schools choose the setting in their admin console and can set it by group, such as year group. Parents will be able to do the same at home for their children’s accounts through Family Link, Google’s parental controls app. Google hasn’t said when that part arrives either, or which ages it covers.",
+    "Gemini stays off by default for schools, which Google had already announced. The changes follow an agreement between Google and the US Federal Trade Commission. Google says the school option applies globally, so UK schools using Google should see it too."
+  ],
+  "do_this": [
+    "If your child uses Google, watch for the new Search setting in the Family Link app over the coming months.",
+    "Want results without AI Overviews today? Search as normal, then tap the Web filter: Google says it shows only text links."
+  ],
+  "source_url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+  "source_name": "Google’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+    "https://support.google.com/websearch/answer/14901683?hl=en-GB"
+  ]
+}
