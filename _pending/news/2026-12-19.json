@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-19",
+  "slug": "claude-quick-write-dictate-any-app",
+  "company": "Anthropic",
+  "headline": "Claude’s free desktop app now lets you talk instead of type in other apps",
+  "summary": "Anthropic has added quick write, a beta feature in the Claude desktop app. Hold a key, speak, and Claude types a tidied-up version into almost any app on your computer, on the free plan too.",
+  "body": [
+    "Anthropic announced quick write on 17 December. Turn it on in the Claude desktop app for Mac, Windows or Linux, click where you want to type, hold a key and talk. Claude cleans up your words and types them in. A second shortcut lets you tell Claude what to write, so it drafts a reply for you to check.",
+    "You can also select text and ask Claude to change it, such as making a paragraph shorter or friendlier. Quick write is in beta on the Free, Pro, Max and Ultra plans. Team and Enterprise accounts don’t have it yet. The announcement doesn’t mention countries, but Claude itself is available in the UK.",
+    "Anthropic says quick write only listens while you hold the shortcut and doesn’t take screenshots. Your audio isn’t stored, but your requests and tidied-up dictations are saved as text. It won’t type into terminals or password fields. Dictation now covers 60 languages, up from 23, with languages other than English in beta."
+  ],
+  "do_this": [
+    "To try it, update the Claude desktop app, then go to Settings, open Desktop app and switch on Dictate anywhere under Quick write.",
+    "On a Mac, hold Right Command to dictate. On Windows, hold Right Ctrl. Press Esc to cancel.",
+    "Your requests stay in your quick write list until you delete them, so clear out anything private."
+  ],
+  "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "source_name": "Anthropic’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://claude.com/resources/articles/talk-instead-of-type",
+    "https://support.claude.com/en/articles/18981055",
+    "https://www.anthropic.com/supported-countries"
+  ]
+}

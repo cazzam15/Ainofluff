@@ -1,59 +1,61 @@
-# AInofluff today: 18 December 2026
-Date: 2026-12-18
+# AInofluff today: 19 December 2026
+Date: 2026-12-19
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Google will let schools and parents switch children to Search without AI
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-18-google-search-without-ai-schools-family-link
-Summary: Google says schools worldwide will soon be able to give pupils a version of Search with no AI Overviews, AI Mode or Lens. Parents will get the same option through Family Link.
-Source: Google’s announcement, https://blog.google/products-and-platforms/products/education/ai-products-controls/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-18-google-search-without-ai-schools-family-link.png
-Image alt text: The headline "Search without AI for children" above "Coming to schools worldwide" and "Parents get it via Family Link".
+Headline: Claude’s free desktop app now lets you talk instead of type in other apps
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-19-claude-quick-write-dictate-any-app
+Summary: Anthropic has added quick write, a beta feature in the Claude desktop app. Hold a key, speak, and Claude types a tidied-up version into almost any app on your computer, on the free plan too.
+Source: Anthropic’s announcement, https://claude.com/resources/articles/talk-instead-of-type
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-19-claude-quick-write-dictate-any-app.png
+Image alt text: The headline "Talk instead of type with Claude" above "Quick write works in other apps" and "Free plan included, in beta".
 
 ## X (280 characters or fewer, link included)
-Google will let schools switch pupils to a version of Search with no AI Overviews, AI Mode or Lens. Parents get the same option in Family Link.
+Claude's desktop app can now type for you in other apps. Hold a key, talk, and it types a tidied-up version where you clicked.
 
-Google says it arrives in the coming months, with no firmer date.
+It's called quick write: in beta on Free, Pro, Max and Ultra plans, for Mac, Windows and Linux.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-18-google-search-without-ai-schools-family-link
+https://www.ainofluff.co.uk/news.html#n-2026-12-19-claude-quick-write-dictate-any-app
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Google will let schools around the world give pupils a version of Search with no AI Overviews, AI Mode or Lens. The Web, Images, Videos, News and Books tabs stay.
+Claude's desktop app now lets you talk instead of type in almost any app on your computer.
 
-Parents will be able to set the same thing for their children's accounts in Family Link.
+Click where you want to type, hold a key and speak. Claude cleans up your words and types them in. A second shortcut asks Claude to draft a reply for you to check.
 
-Google says it arrives "in the coming months" and hasn't given a date.
+Quick write is in beta on the Free, Pro, Max and Ultra plans, on Mac, Windows and Linux. Anthropic says it only listens while you hold the key.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-18-google-search-without-ai-schools-family-link
+https://www.ainofluff.co.uk/news.html#n-2026-12-19-claude-quick-write-dictate-any-app
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Worried about AI answers in your child's Google searches? Google says a fix is coming.
+Tired of typing? Claude's desktop app can now type for you in other apps.
 
-Schools around the world will be able to switch pupils to a version of Search with no AI Overviews, AI Mode or Lens. Parents will get the same option for their children's accounts in Family Link.
+Click where you want to write, hold a key and talk. Claude tidies up your words and types them in. You can also ask it to draft a reply for you to check.
 
-Google says it arrives "in the coming months". No firmer date yet.
+Quick write is in beta on the Free, Pro, Max and Ultra plans, for Mac, Windows and Linux. Anthropic says it only listens while you hold the key, and your audio isn't stored.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Google, 16 Dec 2026.
+Source: Anthropic, 17 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Google will let schools around the world switch pupils to a version of Search with no AI Overviews, AI Mode or Lens. The Web, Images, Videos, News and Books tabs stay.
+Claude's desktop app now lets you talk instead of type in almost any app on your computer, including on the free plan.
 
-Parents will be able to do the same at home through Family Link. Google says the school option arrives "in the coming months" and hasn't named a date.
+Click where you want to type, hold a key and speak. Claude cleans up your words and types them in. Select some text and you can ask Claude to make it shorter or friendlier.
 
-Want results without AI Overviews today? Search as normal, then tap the Web filter.
+Quick write is in beta on the Free, Pro, Max and Ultra plans, for Mac, Windows and Linux. Team and Enterprise accounts don't have it yet. Anthropic says it only listens while you hold the key and doesn't take screenshots.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-18-google-search-without-ai-schools-family-link
+To try it: update the app, open Settings, then Desktop app, and switch on Dictate anywhere.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-19-claude-quick-write-dictate-any-app
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Google Search without AI for kids
-Schools and parents can switch it
-Coming in the next few months
+Claude now types what you say
+Works in almost any app
+Free plan included, in beta
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #ParentingTips #Google
+#AI #AInews #Claude #Productivity
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
