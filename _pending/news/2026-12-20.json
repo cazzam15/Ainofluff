@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "slug": "gemini-for-business-workspace-business-plans",
+  "company": "Google",
+  "headline": "Small firms on Google Workspace can now switch on Gemini for business",
+  "summary": "Google is adding Gemini for business, its AI assistant and agent, to Workspace Business Starter, Standard and Plus plans. Existing customers get it once an admin opts in, with no separate licences needed.",
+  "body": [
+    "Google announced on 16 December that Gemini for business, its AI assistant and agent for multi-step work, is coming to Google Workspace Business Starter, Standard and Plus plans. Opting in gives everyone in your organisation access with no separate licences. Each person gets a set usage limit.",
+    "On Business Standard and Plus, the agent works inside Gmail, Docs, Drive, Calendar and Chat. It can draft replies, schedule meetings, organise files and run tasks on a schedule. Business Starter gets Gemini for business on the web and mobile. Google says teams can turn Gmail threads and Drive files into reports and run Deep Research.",
+    "Already paying for Workspace? Nothing changes until your admin opts in. The rollout for existing customers began on 16 December and runs through January 2027. New customers get it switched on as the rollout reaches them. Google hasn’t said which countries get it. Google Vault, Data Regions and self-serve Google Takeout don’t cover it at launch."
+  ],
+  "do_this": [
+    "If you run your firm’s Workspace account, sign in at admin.google.com as a super administrator and go to AI and agents, then Settings, then Gemini for business. An opt-in option means your account is ready.",
+    "Switching it on gives everyone access at once. You can then limit it to certain teams or groups.",
+    "Third-party AI models and pay-as-you-go credits stay off until you set them up."
+  ],
+  "source_url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+  "source_name": "Google Workspace Updates",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+    "https://workspaceupdates.googleblog.com/",
+    "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-gemini-for-business"
+  ]
+}
