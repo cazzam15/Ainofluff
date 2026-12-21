@@ -1,59 +1,61 @@
-# AInofluff today: 20 December 2026
-Date: 2026-12-20
+# AInofluff today: 21 December 2026
+Date: 2026-12-21
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Small firms on Google Workspace can now switch on Gemini for business
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-20-gemini-for-business-workspace-business-plans
-Summary: Google is adding Gemini for business, its AI assistant and agent, to Workspace Business Starter, Standard and Plus plans. Existing customers get it once an admin opts in, with no separate licences needed.
-Source: Google Workspace Updates, https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-20-gemini-for-business-workspace-business-plans.png
-Image alt text: The headline "Gemini agent for Workspace firms" above "Business Starter, Standard, Plus" and "Admins must opt in to switch it on".
+Headline: ChatGPT can now see through your phone camera while you talk, on paid plans
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
+Summary: OpenAI has added live video and screen sharing to ChatGPT voice chats on iPhone and Android. Paid plans get it; Free and Go users stay on voice only.
+Source: OpenAI’s announcement, https://openai.com/index/introducing-gpt-live-1-2/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-21-chatgpt-live-video-screen-share-paid-plans.png
+Image alt text: The headline "ChatGPT can now see through your phone camera while you talk" above "Live video on iPhone and Android" and "Plus, Pro, Business, Enterprise".
 
 ## X (280 characters or fewer, link included)
-Google is adding Gemini for business, its AI assistant and agent, to Workspace Business Starter, Standard and Plus plans.
+ChatGPT can now look through your phone camera while you talk. Start a voice chat and tap the video icon.
 
-Already a customer? Your admin has to opt in. Rollout runs through January 2027.
+Live video and screen sharing are on iPhone and Android for Plus, Pro, Business and Enterprise. Free and Go stay voice only.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-20-gemini-for-business-workspace-business-plans
+https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Run your business on Google Workspace? Google is adding Gemini for business to Business Starter, Standard and Plus plans, with no separate licences.
+ChatGPT can now listen, talk and look at the same time. Start a voice chat, tap the video icon in the top right corner and point your phone at what you need help with. You can share your screen too.
 
-On Standard and Plus, the agent works inside Gmail, Docs, Drive, Calendar and Chat. It can draft replies, schedule meetings and organise files.
+It works in the iPhone and Android apps for Plus, Pro, Business and Enterprise users. Free and Go users stay on voice only.
 
-Existing customers need an admin to opt in. The rollout runs through January 2027.
+OpenAI warns it can miss quick movements or misread small text.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-20-gemini-for-business-workspace-business-plans
+https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Run your business on Google Workspace? Google is adding Gemini for business to Business Starter, Standard and Plus plans.
+ChatGPT can now look through your phone camera while you talk to it.
 
-On Standard and Plus, the agent works inside Gmail, Docs, Drive, Calendar and Chat. It can draft replies, schedule meetings, organise files and run tasks on a schedule.
+Start a voice chat, tap the video icon in the top right corner and point your phone at what you need help with. You can share your screen too, from the + menu.
 
-Already a customer? Nothing changes until your admin opts in. The rollout runs through January 2027. Google hasn't said which countries get it.
+It works in the iPhone and Android apps for Plus, Pro, Business and Enterprise users. Free and Go users stay on voice only. OpenAI hasn't said which countries get it.
+
+OpenAI warns it can miss quick movements or misread small text, so check anything that matters.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Google, 16 Dec 2026.
+Source: OpenAI, 18 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Small firms on Google Workspace can now switch on Gemini for business, Google's AI assistant and agent for multi-step work.
+ChatGPT can now see through your phone camera while you talk, if you pay for it.
 
-It's coming to Business Starter, Standard and Plus plans, with no separate licences. On Standard and Plus, the agent works inside Gmail, Docs, Drive, Calendar and Chat, drafting replies, scheduling meetings and organising files.
+OpenAI added live video and screen sharing to ChatGPT voice chats on 18 December. Start a voice chat, tap the video icon in the top right corner, and point your phone at what you need help with, or at written text you want translated. To share your screen, open the + menu and choose Share screen.
 
-Existing customers need a super administrator to opt in at admin.google.com, under AI and agents, then Settings, then Gemini for business. Switching it on gives everyone access, and you can then limit it to certain teams. The rollout runs through January 2027.
+It works in the iPhone and Android apps for Plus, Pro, Business and Enterprise users, not on the web or desktop. Free and Go users get a smaller voice model with no video. OpenAI also added 15 new English voices, including UK accents.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-20-gemini-for-business-workspace-business-plans
+https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Gemini agent comes to Workspace
-Business Starter, Standard, Plus
-Your admin has to switch it on
+ChatGPT can now see while you talk
+Paid plans, iPhone and Android
+Free and Go stay voice only
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Gemini #SmallBusiness
+#AI #AInews #ChatGPT #OpenAI
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
