@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-22",
+  "slug": "claude-sonnet-5-6-free-plan-holiday-limits",
+  "company": "Anthropic",
+  "headline": "Claude free users get Sonnet 5.6, and paid plans get up to double limits until 3 January",
+  "summary": "Anthropic has made Claude Sonnet 5.6 the default model for free users on claude.ai. Paying customers get up to twice their usual limits until 3 January.",
+  "body": [
+    "Anthropic released two new Claude models on 21 December: Claude Opus 5.6 and Claude Sonnet 5.6. Sonnet 5.6 is now the default model on the Free plan at claude.ai, so free users get it without changing any settings. Anthropic says it brings “greatly improved intelligence” over Sonnet 5.5. Both new models are available on all paid plans.",
+    "For the holidays, Anthropic is raising usage limits by up to twice the normal amount on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans. The boost runs from 21 December until 4pm US Pacific time on 3 January. Accounts created before 10am Pacific time on 21 December get it automatically. Most people already on an eligible plan also get one free reset of their usage limits, which they must use by 11:59pm Pacific time on 24 December.",
+    "Anthropic also launched Claude 3D Builds. Describe an object, and Claude builds a 3D model you can refine and export for building or 3D printing. Anthropic hasn’t said which plans get 3D Builds. The announcement gives no country list for the new models, but it says extra guest passes for Max and Ultra subscribers aren’t available in the UK or EU."
+  ],
+  "do_this": [
+    "On the free plan? Open claude.ai and start a new chat: Sonnet 5.6 is already the default.",
+    "On a paid plan? Check whether you have a free usage reset waiting, and use it before the end of 24 December, US Pacific time.",
+    "Saving a bigger job, like a long report or a spreadsheet tidy-up? The higher limits run until 3 January."
+  ],
+  "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "source_name": "Anthropic’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.anthropic.com/news",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ]
+}

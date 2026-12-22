@@ -1,61 +1,57 @@
-# AInofluff today: 21 December 2026
-Date: 2026-12-21
+# AInofluff today: 22 December 2026
+Date: 2026-12-22
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: ChatGPT can now see through your phone camera while you talk, on paid plans
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
-Summary: OpenAI has added live video and screen sharing to ChatGPT voice chats on iPhone and Android. Paid plans get it; Free and Go users stay on voice only.
-Source: OpenAI’s announcement, https://openai.com/index/introducing-gpt-live-1-2/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-21-chatgpt-live-video-screen-share-paid-plans.png
-Image alt text: The headline "ChatGPT can now see through your phone camera while you talk" above "Live video on iPhone and Android" and "Plus, Pro, Business, Enterprise".
+Headline: Claude free users get Sonnet 5.6, and paid plans get up to double limits until 3 January
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
+Summary: Anthropic has made Claude Sonnet 5.6 the default model for free users on claude.ai. Paying customers get up to twice their usual limits until 3 January.
+Source: Anthropic’s announcement, https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits.png
+Image alt text: The headline "Claude free plan gets Sonnet 5.6" above "New default model on claude.ai" and "Paid plans: up to 2x limits".
 
 ## X (280 characters or fewer, link included)
-ChatGPT can now look through your phone camera while you talk. Start a voice chat and tap the video icon.
+Claude's free plan now runs Sonnet 5.6 by default on claude.ai.
 
-Live video and screen sharing are on iPhone and Android for Plus, Pro, Business and Enterprise. Free and Go stay voice only.
+Paying? Anthropic is giving eligible plans up to double usage limits until 3 January.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
+https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-ChatGPT can now listen, talk and look at the same time. Start a voice chat, tap the video icon in the top right corner and point your phone at what you need help with. You can share your screen too.
+Anthropic released Claude Sonnet 5.6 on 21 December and made it the default model on the free plan at claude.ai. Open a new chat and you're already using it.
 
-It works in the iPhone and Android apps for Plus, Pro, Business and Enterprise users. Free and Go users stay on voice only.
+On a paid plan? Eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to double usage limits until 3 January. Most also get one free limit reset, to use by 24 December (US Pacific time).
 
-OpenAI warns it can miss quick movements or misread small text.
-
-https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
+https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-ChatGPT can now look through your phone camera while you talk to it.
+Claude's free plan has a new default model: Sonnet 5.6, on claude.ai. Free users get it without touching a setting.
 
-Start a voice chat, tap the video icon in the top right corner and point your phone at what you need help with. You can share your screen too, from the + menu.
+Paying for Claude? Eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to double usage limits from 21 December to 3 January.
 
-It works in the iPhone and Android apps for Plus, Pro, Business and Enterprise users. Free and Go users stay on voice only. OpenAI hasn't said which countries get it.
-
-OpenAI warns it can miss quick movements or misread small text, so check anything that matters.
+Most paid users also get one free reset of their limits. Use it by 24 December, US Pacific time.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: OpenAI, 18 Dec 2026.
+Source: Anthropic, 21 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-ChatGPT can now see through your phone camera while you talk, if you pay for it.
+Free Claude users have a new default model: Sonnet 5.6, released by Anthropic on 21 December. Anthropic says it brings "greatly improved intelligence" over Sonnet 5.5.
 
-OpenAI added live video and screen sharing to ChatGPT voice chats on 18 December. Start a voice chat, tap the video icon in the top right corner, and point your phone at what you need help with, or at written text you want translated. To share your screen, open the + menu and choose Share screen.
+Paying customers get a Christmas boost. Eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to double usage limits until 4pm US Pacific time on 3 January. Most also get one free reset of their limits, to use by the end of 24 December, Pacific time.
 
-It works in the iPhone and Android apps for Plus, Pro, Business and Enterprise users, not on the web or desktop. Free and Go users get a smaller voice model with no video. OpenAI also added 15 new English voices, including UK accents.
+Anthropic also launched Claude 3D Builds: describe an object and Claude builds a 3D model you can refine and export for 3D printing.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-21-chatgpt-live-video-screen-share-paid-plans
+https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-ChatGPT can now see while you talk
-Paid plans, iPhone and Android
-Free and Go stay voice only
+Claude free plan gets Sonnet 5.6
+Paid plans: up to 2x limits
+Boost runs until 3 January
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #ChatGPT #OpenAI
+#AI #AInews #Claude #Anthropic
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
