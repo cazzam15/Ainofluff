@@ -1,57 +1,59 @@
-# AInofluff today: 22 December 2026
-Date: 2026-12-22
+# AInofluff today: 23 December 2026
+Date: 2026-12-23
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Claude free users get Sonnet 5.6, and paid plans get up to double limits until 3 January
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
-Summary: Anthropic has made Claude Sonnet 5.6 the default model for free users on claude.ai. Paying customers get up to twice their usual limits until 3 January.
-Source: Anthropic’s announcement, https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits.png
-Image alt text: The headline "Claude free plan gets Sonnet 5.6" above "New default model on claude.ai" and "Paid plans: up to 2x limits".
+Headline: Meta’s Muse agent can now plan things with your friends’ Muses
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
+Summary: Meta has launched Muse Network, which lets your Muse AI agent talk to the Muses of people you trust to sort out plans. Meta says it will reach everywhere Muse is, and Muse is available in the UK.
+Source: Meta’s announcement, https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-23-meta-muse-network-agents-coordinate.png
+Image alt text: The headline "Your Muse can now plan with friends" above "Muse agents sort plans for you" and "You choose what each one shares".
 
 ## X (280 characters or fewer, link included)
-Claude's free plan now runs Sonnet 5.6 by default on claude.ai.
+Meta's Muse agent can now talk to your friends' Muses to sort plans, from school pickups to a birthday dinner.
 
-Paying? Anthropic is giving eligible plans up to double usage limits until 3 January.
+You pick who it connects with and what it shares. By default it asks before sharing more.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
+https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Anthropic released Claude Sonnet 5.6 on 21 December and made it the default model on the free plan at claude.ai. Open a new chat and you're already using it.
+Meta launched Muse Network on 21 December. Your Muse AI agent can now connect with the Muses of people you trust and sort out plans like school pickups or a birthday dinner.
 
-On a paid plan? Eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to double usage limits until 3 January. Most also get one free limit reset, to use by 24 December (US Pacific time).
+You choose who to connect with and what your Muse shares. By default it checks with you before sharing more. Meta says the feature will reach everywhere Muse is, and Muse is available in the UK.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
+https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Claude's free plan has a new default model: Sonnet 5.6, on claude.ai. Free users get it without touching a setting.
+Meta's Muse agent can now plan things with your friends' Muses.
 
-Paying for Claude? Eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to double usage limits from 21 December to 3 January.
+Muse Network launched on 21 December. Invite a partner, family member or friend, and once they accept, your two agents sort out school pickups, dinners or trips between them. You can watch their conversation live.
 
-Most paid users also get one free reset of their limits. Use it by 24 December, US Pacific time.
+You choose what your Muse shares with each person. By default it checks with you before sharing more.
+
+Meta says it's coming to WhatsApp too, with no date yet.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Anthropic, 21 Dec 2026.
+Source: Meta, 21 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Free Claude users have a new default model: Sonnet 5.6, released by Anthropic on 21 December. Anthropic says it brings "greatly improved intelligence" over Sonnet 5.5.
+Meta launched Muse Network on 21 December. It connects your Muse AI agent with the Muses of people you trust, so the agents can coordinate plans for you. Meta's examples run from school pickups and birthday dinners to customer follow-ups that wait for your approval.
 
-Paying customers get a Christmas boost. Eligible Pro, Max, Ultra, Team and seat-based Enterprise plans get up to double usage limits until 4pm US Pacific time on 3 January. Most also get one free reset of their limits, to use by the end of 24 December, Pacific time.
+You choose who to connect with and what your Muse can share with each person. By default, it checks with you before sharing anything beyond that, and you can follow the agents' conversation live on the connection page.
 
-Anthropic also launched Claude 3D Builds: describe an object and Claude builds a 3D model you can refine and export for 3D printing.
+Meta says Muse Network will be available everywhere Muse is, including inside WhatsApp, though it hasn't given a WhatsApp date. The UK's Competition and Markets Authority confirms Muse is available here.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-22-claude-sonnet-5-6-free-plan-holiday-limits
+https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Claude free plan gets Sonnet 5.6
-Paid plans: up to 2x limits
-Boost runs until 3 January
+Your Muse can now plan with friends
+You choose what each one shares
+Coming to WhatsApp too
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Claude #Anthropic
+#AI #AInews #Meta #MetaMuse
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

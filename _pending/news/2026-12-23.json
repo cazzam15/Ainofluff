@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "slug": "meta-muse-network-agents-coordinate",
+  "company": "Meta",
+  "headline": "Meta’s Muse agent can now plan things with your friends’ Muses",
+  "summary": "Meta has launched Muse Network, which lets your Muse AI agent talk to the Muses of people you trust to sort out plans. Meta says it will reach everywhere Muse is, and Muse is available in the UK.",
+  "body": [
+    "Meta launched Muse Network on 21 December. Muse is Meta’s AI agent: an assistant you chat to and hand tasks. Muse Network connects your Muse with the Muses of people you trust, such as a partner, family, close friends or colleagues, so the agents can handle the back-and-forth between you.",
+    "Meta’s examples include school pickups, a birthday dinner, a week-long trip and customer follow-ups that wait for your approval. You send an invite from the Network tab in the Muse app, or ask your Muse to send one. Once the other person accepts, you meet their Muse. Each person keeps their own Muse and preferences, and you can follow the two agents’ conversation live on the connection page.",
+    "You choose who to connect with and what your Muse can share. By default, your Muse checks with you before sharing details beyond what you’ve allowed for that connection, and you can change those limits for each person at any time. You can also share spaces you’ve built in Muse, like shopping lists or trip planners, and edit them together.",
+    "Meta says Muse Network and shared spaces will be available everywhere Muse is, and it will work inside WhatsApp too. Meta hasn’t given a date for WhatsApp. The UK’s Competition and Markets Authority confirms Muse is available here, so UK users should get the feature."
+  ],
+  "do_this": [
+    "Before you connect with someone, decide what your Muse may share with them, and set it per person.",
+    "Leave the default check switched on, so your Muse asks you before it shares anything extra.",
+    "Watch the conversation on the connection page the first few times, to see what your Muse says on your behalf."
+  ],
+  "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "source_name": "Meta’s announcement",
+  "checked_sources": [
+    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+    "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+    "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+    "https://about.fb.com/news/"
+  ]
+}
