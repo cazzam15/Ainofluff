@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-24",
+  "slug": "chatgpt-sound-effects-music-speech-paid-plans",
+  "company": "OpenAI",
+  "headline": "ChatGPT can now add sound effects, music and speech to your projects",
+  "summary": "OpenAI has started rolling out sound generation to every paid ChatGPT plan, worldwide, on web and desktop. Describe the sounds you want and ChatGPT adds them to your video, animation or game.",
+  "body": [
+    "OpenAI added sound generation to ChatGPT and Codex on 23 December. Type what you want to hear and when, and ChatGPT creates sound effects, background ambience, instrumental music or spoken narration, then layers them into your project. OpenAI’s example: “Add quiet rain throughout the scene and a creak when the door opens.”",
+    "OpenAI says the feature is rolling out globally to all paid ChatGPT plans on web and desktop, so UK subscribers should see it. Free users don’t get it. In ChatGPT you need to use Work with higher reasoning switched on; it won’t run in Instant. Usage limits apply, but OpenAI hasn’t said what they are.",
+    "There are limits on what it makes. Music is instrumental only: no songs, lyrics or singing, and you can’t ask for a track in a named artist’s style. It can produce narration with synthetic voices but won’t clone a voice. It can’t edit audio you upload or clean up background noise either.",
+    "If you run a small business, you could use it to give a product video a soundtrack and a voiceover. Start with a short clip and play it back with the volume up before you share it."
+  ],
+  "do_this": [
+    "On a paid plan, open ChatGPT on the web or desktop app, choose Work with higher reasoning, and describe the sounds you want and when they should play.",
+    "Ask for changes in plain words, such as “make the rain quieter” or “start the music two seconds later”.",
+    "Describe instruments and mood for music, since it won’t copy a named artist’s style."
+  ],
+  "source_url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+  "source_name": "OpenAI’s help centre",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "https://gemini.google/gb/release-notes/?hl=en-GB"
+  ]
+}

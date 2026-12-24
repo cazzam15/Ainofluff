@@ -1,59 +1,59 @@
-# AInofluff today: 23 December 2026
-Date: 2026-12-23
+# AInofluff today: 24 December 2026
+Date: 2026-12-24
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Meta’s Muse agent can now plan things with your friends’ Muses
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
-Summary: Meta has launched Muse Network, which lets your Muse AI agent talk to the Muses of people you trust to sort out plans. Meta says it will reach everywhere Muse is, and Muse is available in the UK.
-Source: Meta’s announcement, https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-23-meta-muse-network-agents-coordinate.png
-Image alt text: The headline "Your Muse can now plan with friends" above "Muse agents sort plans for you" and "You choose what each one shares".
+Headline: ChatGPT can now add sound effects, music and speech to your projects
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-24-chatgpt-sound-effects-music-speech-paid-plans
+Summary: OpenAI has started rolling out sound generation to every paid ChatGPT plan, worldwide, on web and desktop. Describe the sounds you want and ChatGPT adds them to your video, animation or game.
+Source: OpenAI’s help centre, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-24-chatgpt-sound-effects-music-speech-paid-plans.png
+Image alt text: The headline "ChatGPT can now add sound" above "Sound effects, music and speech" and "All paid plans, web and desktop".
 
 ## X (280 characters or fewer, link included)
-Meta's Muse agent can now talk to your friends' Muses to sort plans, from school pickups to a birthday dinner.
+ChatGPT can now add sound effects, ambience, instrumental music and narration to your projects.
 
-You pick who it connects with and what it shares. By default it asks before sharing more.
+It's rolling out worldwide on every paid plan, web and desktop. No songs or singing, and no voice cloning.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
+https://www.ainofluff.co.uk/news.html#n-2026-12-24-chatgpt-sound-effects-music-speech-paid-plans
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Meta launched Muse Network on 21 December. Your Muse AI agent can now connect with the Muses of people you trust and sort out plans like school pickups or a birthday dinner.
+OpenAI added sound generation to ChatGPT on 23 December. Describe what you want to hear and when, and it layers sound effects, ambience, instrumental music or narration into your video, animation or game.
 
-You choose who to connect with and what your Muse shares. By default it checks with you before sharing more. Meta says the feature will reach everywhere Muse is, and Muse is available in the UK.
+It's rolling out worldwide on every paid plan, on web and desktop. Music is instrumental only, and it won't clone voices.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
+https://www.ainofluff.co.uk/news.html#n-2026-12-24-chatgpt-sound-effects-music-speech-paid-plans
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Meta's Muse agent can now plan things with your friends' Muses.
+ChatGPT can now add sound to your projects.
 
-Muse Network launched on 21 December. Invite a partner, family member or friend, and once they accept, your two agents sort out school pickups, dinners or trips between them. You can watch their conversation live.
+Describe what you want to hear and when. It adds sound effects, ambience, instrumental music or narration.
 
-You choose what your Muse shares with each person. By default it checks with you before sharing more.
+It's rolling out worldwide on every paid plan, on web and desktop. Free users don't get it.
 
-Meta says it's coming to WhatsApp too, with no date yet.
+Music is instrumental only: no songs, lyrics or singing. It won't clone a voice either.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Meta, 21 Dec 2026.
+Source: OpenAI, 23 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Meta launched Muse Network on 21 December. It connects your Muse AI agent with the Muses of people you trust, so the agents can coordinate plans for you. Meta's examples run from school pickups and birthday dinners to customer follow-ups that wait for your approval.
+OpenAI added sound generation to ChatGPT on 23 December. Type what you want to hear and when, such as "quiet rain throughout the scene and a creak when the door opens", and ChatGPT layers sound effects, ambience, instrumental music or narration into your project.
 
-You choose who to connect with and what your Muse can share with each person. By default, it checks with you before sharing anything beyond that, and you can follow the agents' conversation live on the connection page.
+It's rolling out worldwide on every paid ChatGPT plan, on web and desktop. You need Work with higher reasoning switched on. Music is instrumental only, it won't copy a named artist's style, and it won't clone voices.
 
-Meta says Muse Network will be available everywhere Muse is, including inside WhatsApp, though it hasn't given a WhatsApp date. The UK's Competition and Markets Authority confirms Muse is available here.
+Running a small business? Try it on a short product video first.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-23-meta-muse-network-agents-coordinate
+https://www.ainofluff.co.uk/news.html#n-2026-12-24-chatgpt-sound-effects-music-speech-paid-plans
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Your Muse can now plan with friends
-You choose what each one shares
-Coming to WhatsApp too
+ChatGPT can now add sound
+Effects, music and narration
+Paid plans, web and desktop
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Meta #MetaMuse
+#AI #AInews #ChatGPT #OpenAI
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
