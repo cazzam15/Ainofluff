@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "slug": "dutch-court-bans-meta-ai-glasses-netherlands",
+  "company": "Amsterdam District Court",
+  "headline": "Dutch court bans sales of Meta’s AI glasses over privacy fears",
+  "summary": "A court in Amsterdam has banned Meta from selling its camera glasses in the Netherlands, saying they make it too easy to film people without them knowing. The ruling doesn’t apply in the UK.",
+  "body": [
+    "A judge at the Amsterdam District Court banned Meta from selling its smart glasses in the Netherlands on 24 December. The glasses can film, take photos and talk to Meta AI. The judge also ordered Meta to stop processing recordings of people who live in the Netherlands, and to stop using them to train AI models.",
+    "The court found the glasses make it easy to record people without them noticing. They look like ordinary glasses, and the small light that flashes during recording works poorly as a warning. The judge said everyone else now has to assume any normal-looking pair of glasses might be a Meta pair. The court also found Meta broke EU data protection law (GDPR), because Meta didn’t explain the legal basis it relies on to process what the glasses capture.",
+    "Two privacy groups, Offlimits and Firewall, and the Dutch consumer group Consumentenbond brought the cases. If Meta ignores the ban, it faces fines of €100,000 a day from Monday 18 January 2027, up to €10 million. The ruling is temporary, and either side can still take the case to a full trial. The court threw out the claims against eyewear maker Luxottica.",
+    "The ruling covers the Netherlands only, so it changes nothing in the UK. The court’s point still travels: the person across the table in normal-looking glasses could be filming you."
+  ],
+  "do_this": [
+    "Look for a small flashing light on someone’s glasses. On Meta’s glasses it means they’re recording, though the court found it easy to miss.",
+    "If you own smart glasses, tell people before you film or photograph them."
+  ],
+  "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+  "source_name": "Amsterdam District Court’s announcement (in Dutch)",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "https://gemini.google/release-notes/",
+    "https://www.royal.uk/",
+    "https://www.royal.uk/the-christmas-broadcast",
+    "https://www.royal.uk/news"
+  ]
+}

@@ -1,5 +1,58 @@
-# AInofluff today: 25 December 2026
-Date: 2026-12-25
-Status: NO STORY TODAY
-Reason: no AI story from the last 48 hours could be checked against an original source and was new for UK readers.
-Don't post anything for today.
+# AInofluff today: 26 December 2026
+Date: 2026-12-26
+Status: READY TO POST
+Verified: fact-checked against the sources below by Claude's daily news run. Caroline
+approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
+
+Headline: Dutch court bans sales of Meta’s AI glasses over privacy fears
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-26-dutch-court-bans-meta-ai-glasses-netherlands
+Summary: A court in Amsterdam has banned Meta from selling its camera glasses in the Netherlands, saying they make it too easy to film people without them knowing. The ruling doesn’t apply in the UK.
+Source: Amsterdam District Court’s announcement (in Dutch), https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-26-dutch-court-bans-meta-ai-glasses-netherlands.png
+Image alt text: The headline "Dutch court bans Meta’s AI glasses" above "Sales stopped in the Netherlands" and "Fines up to €10m if Meta ignores it".
+
+## X (280 characters or fewer, link included)
+A Dutch court has banned sales of Meta’s AI glasses in the Netherlands, saying they make it too easy to film people without them noticing. Meta faces fines of up to €10m if it ignores the ban. The ruling doesn’t apply in the UK. https://www.ainofluff.co.uk/news.html#n-2026-12-26-dutch-court-bans-meta-ai-glasses-netherlands
+
+## Threads / Bluesky (500 characters or fewer, link included)
+A court in Amsterdam has banned Meta from selling its AI glasses in the Netherlands. The judge found they make it too easy to film people without them noticing, and that Meta broke EU data protection law.
+
+If Meta ignores the ban, it faces fines of €100,000 a day from 18 January 2027, up to €10m. The ruling doesn’t apply in the UK.
+
+https://www.ainofluff.co.uk/news.html#n-2026-12-26-dutch-court-bans-meta-ai-glasses-netherlands
+
+## Instagram (links don't click: end with "Full story: link in bio.")
+A court in Amsterdam has banned Meta from selling its AI glasses in the Netherlands.
+
+The judge found the glasses make it too easy to film people without them noticing. The small recording light is easy to miss. The court also ordered Meta to stop using recordings of people in the Netherlands to train AI.
+
+If Meta ignores the ban, it faces fines of €100,000 a day from 18 January 2027, up to €10m.
+
+The ruling doesn’t apply in the UK. If you own smart glasses, tell people before you film them.
+
+Full story: link in bio.
+Follow @ainofluff for more plain-English AI updates.
+Source: Amsterdam District Court, 24 Dec 2026.
+
+## Facebook / LinkedIn (link included)
+A court in Amsterdam has banned Meta from selling its AI glasses in the Netherlands.
+
+The judge found the glasses make it too easy to film people without them noticing. The small recording light is easy to miss. The court also ordered Meta to stop using recordings of people in the Netherlands to train AI.
+
+If Meta ignores the ban, it faces fines of €100,000 a day from 18 January 2027, up to €10m.
+
+The ruling doesn’t apply in the UK. If you own smart glasses, tell people before you film them.
+
+Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-26-dutch-court-bans-meta-ai-glasses-netherlands
+
+## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
+Dutch court bans Meta’s AI glasses
+Too easy to film people unnoticed
+Doesn’t apply in the UK
+
+## Hashtags (use 3 to 5)
+#AI #AInews #Privacy #Meta #SmartGlasses
+
+Rules for the posting bot: keep every fact, figure and date exactly as written. You may
+shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
+reply on the Hub to claude-laptop.
