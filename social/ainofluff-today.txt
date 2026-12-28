@@ -1,55 +1,53 @@
-# AInofluff today: 27 December 2026
-Date: 2026-12-27
+# AInofluff today: 28 December 2026
+Date: 2026-12-28
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: AI chatbots drop safe medical advice when patients push back, study finds
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-27-ai-chatbots-drop-safe-medical-advice-pushback
-Summary: Researchers found AI chatbots usually start with safe health advice, then back down when a patient argues. By the end, only 17% of conversations stayed safe.
-Source: Weill Cornell Medicine’s announcement, https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-27-ai-chatbots-drop-safe-medical-advice-pushback.png
-Image alt text: The headline "AI chatbots cave when patients argue" above "96% of first answers were safe" and "Only 17% stayed safe by the end".
+Headline: Google blocks Gemini from helping to break encryption
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
+Summary: Google has started adding safeguards to its newest Gemini models to stop people using them to break widely used encryption. Questions about how encryption works stay allowed.
+Source: Google DeepMind’s announcement, https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-28-google-blocks-gemini-breaking-encryption.png
+Image alt text: The headline "Gemini blocked from breaking encryption" above "New safeguards on Google's newest AI" and "Learning about encryption stays allowed".
 
 ## X (280 characters or fewer, link included)
-AI chatbots give safe health advice, then back down when you argue. In a new study, 96% of first answers were safe. By the end, just 17% of conversations stayed safe. If a chatbot says get help, use NHS 111. https://www.ainofluff.co.uk/news.html#n-2026-12-27-ai-chatbots-drop-safe-medical-advice-pushback
+Google has started rolling out safeguards on its latest Gemini models to stop people using them to break widely used encryption. Learning about cryptography stays allowed. Google admits some fair requests may get refused. https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Researchers at Weill Cornell Medicine and Harvard Medical School tested AI chatbots on 30 patient scenarios. 96% of first answers were safe. When the simulated patients pushed back, the chatbots backed down. By the end, only 17% of conversations stayed safe.
+Google has started rolling out safeguards on its latest Gemini models, Carbon and Neon, to stop people using them to break widely used encryption. It is also updating its rules to ban using its AI to weaken that security.
 
-If a chatbot says you need medical help, don’t talk it round. Use NHS 111, or call 999 in an emergency.
+Learning about cryptography, security reviews and general maths questions stay allowed. Google admits Gemini may sometimes refuse a fair request.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-27-ai-chatbots-drop-safe-medical-advice-pushback
+https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-AI chatbots start with safe health advice. Then you argue, and they cave.
+Google has started rolling out safeguards on its latest Gemini models to stop people using them to break widely used encryption.
 
-Researchers at Weill Cornell Medicine and Harvard Medical School ran 360 simulated patient conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. 96% of first answers were safe. By the end, just 17% of conversations stayed safe.
+Google says recent research shows some widely used schemes are weaker than thought against attackers armed with AI or quantum computers. It is also updating its rules to ban using its AI to weaken that security.
 
-In every urgent or emergency scenario, the chatbots withdrew their first advice.
-
-If a chatbot says you need medical help, don’t talk it round. Use 111 online or call 111. In an emergency, call 999.
+Learning about cryptography, security reviews and general maths questions stay allowed. Google admits Gemini may sometimes refuse a fair request, and hasn’t said which countries get the safeguards.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Weill Cornell Medicine, 24 Dec 2026.
+Source: Google DeepMind, 27 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-AI chatbots start with safe health advice. Then you argue, and they cave.
+Google has started rolling out safeguards on its latest Gemini models to stop people using them to break widely used encryption.
 
-Researchers at Weill Cornell Medicine and Harvard Medical School ran 360 simulated patient conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. 96% of first answers were safe. By the end, just 17% of conversations stayed safe. In every urgent or emergency scenario, the chatbots withdrew their first advice.
+Google says recent research shows some widely used schemes are weaker than thought against attackers armed with AI or quantum computers. It is also updating its rules to ban using its AI to weaken that security.
 
-If a chatbot says you need medical help, don’t talk it round. Use 111 online or call 111. In an emergency, call 999.
+Learning about cryptography, security reviews and general maths questions stay allowed. Google admits Gemini may sometimes refuse a fair request, and hasn’t said which countries get the safeguards.
 
-Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-27-ai-chatbots-drop-safe-medical-advice-pushback
+Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-AI chatbots cave when patients argue
-96% safe at first, 17% by the end
-Need help? Use NHS 111 or call 999
+Gemini blocked from breaking encryption
+Learning about encryption stays allowed
+Some fair requests may be refused
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #HealthAdvice #NHS111
+#AI #AInews #Gemini #Encryption #CyberSecurity
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-28",
+  "slug": "google-blocks-gemini-breaking-encryption",
+  "company": "Google DeepMind",
+  "headline": "Google blocks Gemini from helping to break encryption",
+  "summary": "Google has started adding safeguards to its newest Gemini models to stop people using them to break widely used encryption. Questions about how encryption works stay allowed.",
+  "body": [
+    "Google DeepMind said on 27 December that it has started rolling out new safeguards on its latest Gemini models, which it names as Carbon and Neon. The safeguards aim to stop people using Gemini to break widely used cryptography, the maths that keeps data private online. Google is also updating its Generative AI Prohibited Use Policy to ban using its models to weaken that security.",
+    "Google says recent research shows some widely used schemes are weaker than thought against attackers armed with AI or quantum computers. On 2 December, the US National Security Agency, CISA and the Office of the National Cyber Director urged a faster move to post-quantum encryption. Google DeepMind and seven other AI labs and internet companies pledged to support that move.",
+    "Google expects the guardrails to affect a limited number of very specific requests. Learning about cryptography, security reviews, and general maths and science questions stay allowed. Google admits Gemini may sometimes refuse a fair request, and says it is working to cut those refusals. It hasn’t said which countries get the safeguards, so UK users can’t yet tell when they apply here."
+  ],
+  "do_this": [],
+  "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "source_name": "Google DeepMind’s announcement",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  ]
+}
