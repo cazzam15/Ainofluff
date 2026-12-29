@@ -1,53 +1,53 @@
-# AInofluff today: 28 December 2026
-Date: 2026-12-28
+# AInofluff today: 29 December 2026
+Date: 2026-12-29
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Google blocks Gemini from helping to break encryption
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
-Summary: Google has started adding safeguards to its newest Gemini models to stop people using them to break widely used encryption. Questions about how encryption works stay allowed.
-Source: Google DeepMind’s announcement, https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-28-google-blocks-gemini-breaking-encryption.png
-Image alt text: The headline "Gemini blocked from breaking encryption" above "New safeguards on Google's newest AI" and "Learning about encryption stays allowed".
+Headline: Never give an AI agent your bank login, UK money watchdog says
+Link: https://www.ainofluff.co.uk/news.html#n-2026-12-29-fca-never-give-ai-agent-bank-login
+Summary: The Financial Conduct Authority tells anyone trying an AI agent never to hand it banking passwords, statements or personal documents. HSBC UK already bars third-party AI agents from its customers’ accounts.
+Source: the FCA’s consumer guide to using personal AI agents, https://www.fca.org.uk/consumers/using-personal-ai-agents
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-29-fca-never-give-ai-agent-bank-login.png
+Image alt text: The headline "Never give an AI agent your bank login" above "UK money watchdog’s advice" and "HSBC UK bars third-party AI agents".
 
 ## X (280 characters or fewer, link included)
-Google has started rolling out safeguards on its latest Gemini models to stop people using them to break widely used encryption. Learning about cryptography stays allowed. Google admits some fair requests may get refused. https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
+Letting an AI agent handle your money? The FCA says never share your banking login, passwords or statements with it. HSBC UK already bars third-party AI agents from customer accounts. https://www.ainofluff.co.uk/news.html#n-2026-12-29-fca-never-give-ai-agent-bank-login
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Google has started rolling out safeguards on its latest Gemini models, Carbon and Neon, to stop people using them to break widely used encryption. It is also updating its rules to ban using its AI to weaken that security.
+Letting an AI agent handle your money? The FCA says never share your banking login, passwords, statements or personal documents with it.
 
-Learning about cryptography, security reviews and general maths questions stay allowed. Google admits Gemini may sometimes refuse a fair request.
+You may not get your usual rights to complain or claim compensation if it goes wrong. HSBC UK already bars third-party AI agents from customer accounts.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
+https://www.ainofluff.co.uk/news.html#n-2026-12-29-fca-never-give-ai-agent-bank-login
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Google has started rolling out safeguards on its latest Gemini models to stop people using them to break widely used encryption.
+AI agents can now compare products, fill in forms and make payments for you. The UK’s money watchdog, the FCA, has one firm rule: never share your banking login, passwords, statements or personal documents with one.
 
-Google says recent research shows some widely used schemes are weaker than thought against attackers armed with AI or quantum computers. It is also updating its rules to ban using its AI to weaken that security.
+You may not get your usual rights to complain or claim compensation if something goes wrong. Fraudsters can target agents too, with hidden instructions tucked into webpages.
 
-Learning about cryptography, security reviews and general maths questions stay allowed. Google admits Gemini may sometimes refuse a fair request, and hasn’t said which countries get the safeguards.
+HSBC UK already bars third-party AI agents from its customers’ accounts. Ask your bank before you connect one.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Google DeepMind, 27 Dec 2026.
+Source: Financial Conduct Authority, 30 Nov 2026.
 
 ## Facebook / LinkedIn (link included)
-Google has started rolling out safeguards on its latest Gemini models to stop people using them to break widely used encryption.
+AI agents can now compare products, fill in forms and make payments for you. The UK’s money watchdog, the FCA, has one firm rule: never share your banking login, passwords, statements or personal documents with one.
 
-Google says recent research shows some widely used schemes are weaker than thought against attackers armed with AI or quantum computers. It is also updating its rules to ban using its AI to weaken that security.
+You may not get your usual rights to complain or claim compensation if something goes wrong. Fraudsters can target agents too, with hidden instructions tucked into webpages.
 
-Learning about cryptography, security reviews and general maths questions stay allowed. Google admits Gemini may sometimes refuse a fair request, and hasn’t said which countries get the safeguards.
+HSBC UK already bars third-party AI agents from its customers’ accounts. Ask your bank before you connect one.
 
-Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-28-google-blocks-gemini-breaking-encryption
+Full story: https://www.ainofluff.co.uk/news.html#n-2026-12-29-fca-never-give-ai-agent-bank-login
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Gemini blocked from breaking encryption
-Learning about encryption stays allowed
-Some fair requests may be refused
+Never give an AI agent your bank login
+UK money watchdog’s advice
+Ask your bank before connecting one
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Gemini #Encryption #CyberSecurity
+#AI #AInews #AIagents #Banking #ScamAwareness
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

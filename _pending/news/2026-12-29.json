@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "slug": "fca-never-give-ai-agent-bank-login",
+  "company": "Financial Conduct Authority",
+  "headline": "Never give an AI agent your bank login, UK money watchdog says",
+  "summary": "The Financial Conduct Authority tells anyone trying an AI agent never to hand it banking passwords, statements or personal documents. HSBC UK already bars third-party AI agents from its customers’ accounts.",
+  "body": [
+    "An AI agent goes further than a chatbot. It acts for you: comparing products, filling in forms, making payments or buying things. The Financial Conduct Authority (FCA) has one firm rule for anyone letting one near their money: “Never share banking login details or passwords, bank statements or personal documents with an AI agent.”",
+    "The FCA’s guidance for consumers, first published on 24 November and updated on 30 November, warns that you “may not have the usual rights to complain or claim compensation if something goes wrong”. It also says fraudsters can target AI agents, for example with hidden instructions tucked into webpages.",
+    "Your bank may block the agent anyway. HSBC UK says it “does not permit third-party AI agents to access our customers’ accounts”, and that covers payments, fund transfers and changes to security settings. The FCA points to regulated open banking services as a safer way for an agent to see your information without your password."
+  ],
+  "do_this": [
+    "Keep your banking password, statements and one-time passcodes away from any AI agent.",
+    "Ask your bank whether it allows AI agents on your account before you connect one.",
+    "If an agent does something you didn’t expect, stop it, remove its access and call your bank."
+  ],
+  "source_url": "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+  "source_name": "the FCA’s consumer guide to using personal AI agents",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.fca.org.uk/consumers/using-personal-ai-agents",
+    "https://www.fca.org.uk/consumers/using-ai-agents",
+    "https://www.fca.org.uk/news",
+    "https://www.hsbc.co.uk/ai-agents/",
+    "https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents"
+  ]
+}
