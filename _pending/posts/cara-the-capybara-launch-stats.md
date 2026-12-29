@@ -7,7 +7,7 @@
 
 On 27 December I launched Cara the Capybara on TikTok, Instagram and YouTube as @hellocarathecapybara. Cara is an AI character: Muse makes the videos, and every one carries an AI label.
 
-I promised myself I'd share real numbers, including the small ones. These are the Instagram figures, checked on Tuesday 29 December at 09:12.
+Here are the Instagram figures, checked on Tuesday 29 December at 09:12.
 
 ## Five reels, two days
 
@@ -24,7 +24,7 @@ On launch evening the reels had 850 views between them. A day and a half later t
 
 ## What stands out
 
-The duckling reel pulled the most views. The strawberry picnic got the most likes, 12, even with fewer views. The intro reel, "Hello, I'm Cara", came last of the four launch-day posts with 273 views. People seem to want to see Cara doing something before they meet her.
+The duckling reel pulled the most views. The strawberry picnic got the most likes, 12, even with fewer views. The intro reel, "Hello, I'm Cara", came last of the four launch-day posts with 273 views. My guess: people want to see Cara doing something before they meet her.
 
 The paddling reel went live at 17:00 on 28 December and had 11 views by the next morning. It's too early to read anything into that.
 
