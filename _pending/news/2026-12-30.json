@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "slug": "claude-desktop-device-check-switched-off",
+  "company": "Anthropic",
+  "headline": "Anthropic switches off a test that checked Claude users’ computers",
+  "summary": "Anthropic ran a test in the Claude desktop app that gathered details about some users’ computers. It has turned the test off for everyone and says it is deleting the data.",
+  "body": [
+    "Anthropic, the company behind Claude, has ended a fraud test it ran inside the Claude desktop app from 15 to 27 December. The test reached fewer than 10% of Free, Pro, Max and Ultra accounts. Team, Enterprise and API accounts were left out, but a personal account on a work computer may have been included.",
+    "The company says it was trying to catch fake accounts created in bulk and resold to people who had been banned. Depending on the computer, the check gathered scrambled device identifiers, hardware details, disk encryption and antivirus status, VPN or proxy use, and your time zone, language and country. Anthropic admits the code “was broader than the test required, and could have allowed for access to data that we did not collect.”",
+    "Anthropic says the test did not read your chats, your documents or anything you typed. It is deleting the data, “except in limited circumstances where we’re legally required to keep it.” The iPhone and Android apps carried similar code, which is now switched off. Anthropic’s notice names no countries, and it hasn’t said whether it will tell people who were in the test."
+  ],
+  "do_this": [
+    "Update the Claude desktop app to remove the leftover code. It normally updates itself, or you can download the latest version at claude.ai/download.",
+    "If your employer manages your computer, ask your IT team to install the update.",
+    "Install the next Claude update on your phone when it arrives. You don’t need to do anything to get your data deleted."
+  ],
+  "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "source_name": "Anthropic’s Claude Help Center notice",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+  ]
+}
