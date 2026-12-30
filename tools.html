@@ -235,7 +235,7 @@
     .footer-copy a { color: #444441; }
 
     @media (max-width: 680px) {
-      .nav-links { display: none; }
+      .nav-links li:not(.nav-free) { display: none; }
       .build { grid-template-columns: 1fr; gap: 16px; }
       .build-side { flex-direction: row; flex-wrap: wrap; align-items: center; padding-top: 0; }
       .cta { grid-template-columns: 1fr; padding: 32px 24px; }
@@ -273,6 +273,7 @@
   <nav>
     <a href="index.html" class="nav-logo">ai<span>nofluff</span></a>
     <ul class="nav-links">
+      <li class="nav-free"><a href="free.html">Free</a></li>
       <li><a href="index.html#posts">Posts</a></li>
       <li><a href="news.html">AI news</a></li>
       <li><a href="tools.html" aria-current="page">New tools</a></li>

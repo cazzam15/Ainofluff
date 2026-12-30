@@ -159,8 +159,8 @@
       .newsletter { padding: 32px 24px; }
       .newsletter-form { flex-direction: column; }
       .newsletter-split { grid-template-columns: 1fr; gap: 32px; }
-      .nav-links li:not(.nav-shop-item) { display: none; }
-      .nav-links { gap: 0; }
+      .nav-links li:not(.nav-shop-item):not(.nav-free) { display: none; }
+      .nav-links { gap: 20px; }
       footer { justify-content: flex-start; gap: 20px; }
       .today { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
     }
@@ -177,6 +177,7 @@
   <nav>
     <a href="/" class="nav-logo">ai<span>nofluff</span></a>
     <ul class="nav-links">
+      <li class="nav-free"><a href="free.html">Free</a></li>
       <li><a href="#posts">Posts</a></li>
       <li><a href="news.html">AI news</a></li>
       <li><a href="tools.html">New tools</a></li>
