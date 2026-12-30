@@ -100,8 +100,8 @@
       .bundle { grid-template-columns: 1fr; gap: 28px; }
       .bundle-right { border-left: none; border-top: 1px solid #1A1F2B; padding-left: 0; padding-top: 28px; }
       .how { grid-template-columns: 1fr; gap: 24px; }
-      .nav-links li:not(.nav-back-item) { display: none; }
-      .nav-links { gap: 0; }
+      .nav-links li:not(.nav-back-item):not(.nav-free) { display: none; }
+      .nav-links { gap: 20px; }
       footer { justify-content: flex-start; gap: 20px; }
     }
   </style>
@@ -112,6 +112,7 @@
   <nav>
     <a href="index.html" class="nav-logo">ai<span>nofluff</span></a>
     <ul class="nav-links">
+      <li class="nav-free"><a href="free.html">Free</a></li>
       <li class="nav-back-item"><a href="index.html#posts">Posts</a></li>
       <li><a href="posts/ai-tools-small-business.html">Small business</a></li>
       <li><a href="tools.html">New tools</a></li>
