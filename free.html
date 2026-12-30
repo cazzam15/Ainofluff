@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Free AI help for busy UK families | ainofluff</title>
-  <meta name="description" content="Free 2027 UK family calendar, weekly meal planner and fill-in AI prompts for dinners and school letters. No email needed.">
+  <meta name="description" content="Free 2027 UK family calendar, weekly meal planner, family AI rules and fill-in AI prompts for dinners and school letters. No email needed.">
   <link rel="canonical" href="https://www.ainofluff.co.uk/free.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,18 +34,18 @@
     .wrap { padding-top: 56px; }
     .wrap > h2 { font-size: 26px; margin-bottom: 8px; }
     .lead { max-width: 42em; margin-bottom: 24px; }
-    .downloads { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .downloads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
     .dl { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
     .dl .pic { background: var(--teal-light); height: 280px; padding: 24px 24px 0; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; }
     .dl img { display: block; max-width: 100%; height: auto; box-shadow: 0 6px 24px rgba(15,17,23,.18); }
-    .dl .tall img { width: 300px; }
+    .dl .tall img { width: 260px; }
     .dl .body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
     .dl h3 { font-size: 21px; margin-bottom: 8px; }
     .dl p { margin-bottom: 18px; flex: 1; }
     .btn { display: inline-block; background: var(--dark); color: #fff; font: 600 16px 'Inter', sans-serif; padding: 13px 22px; border: 0; border-radius: 8px; text-decoration: none; cursor: pointer; width: fit-content; }
     .btn:hover { background: #2A3042; }
     a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
-    .size { font-size: 14px; color: #5F5E58; display: inline-block; margin: 8px 0 0 12px; white-space: nowrap; }
+    .size { font-size: 14px; color: #5F5E58; display: block; margin-top: 8px; }
     .tool { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 28px; }
     .tool label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 14px; }
     .tool input { display: block; width: 100%; margin-top: 5px; font: 400 16px 'Inter', sans-serif; color: var(--text); padding: 11px 12px; border: 1px solid #8C8A80; border-radius: 8px; background: #fff; }
@@ -53,6 +53,8 @@
     .out { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--surface); border-radius: 8px; padding: 18px; font: 400 15px/1.6 'Inter', sans-serif; margin-bottom: 16px; }
     .said { margin-left: 12px; font-weight: 600; color: #0B6B4E; }
     .checks { margin: 20px 0 0 20px; max-width: 46em; } .checks li { margin-bottom: 6px; }
+    .nat5 { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 24px 28px; }
+    .nat5 h2 { font-size: 21px; margin-bottom: 6px; } .nat5 a { color: #0B6B4E; font-weight: 600; }
     .news { background: var(--dark); border-radius: 12px; padding: 32px; margin-top: 56px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; }
     .news h2 { color: var(--off-white); font-size: 22px; margin-bottom: 6px; } .news p { color: #B9B7AD; }
     .news .btn { background: var(--teal); color: var(--dark); }
@@ -63,11 +65,11 @@
     .footer-links a { font-size: 13px; color: #888780; text-decoration: none; transition: color 0.15s; }
     .footer-links a:hover { color: var(--off-white); }
     .footer-copy { font-size: 12px; color: #888780; }
+    @media (max-width: 960px) { .downloads { grid-template-columns: minmax(0, 1fr); } }
     @media (max-width: 760px) {
-      .downloads, .tool { grid-template-columns: minmax(0, 1fr); }
+      .tool { grid-template-columns: minmax(0, 1fr); }
       .tool { padding: 20px; }
       .dl .pic { height: 220px; }
-      .size { display: block; margin-left: 0; }
       .nav-links li:not(.keep) { display: none; }
       footer { justify-content: flex-start; gap: 20px; }
       .footer-links { flex-wrap: wrap; }
@@ -89,13 +91,13 @@
 
   <header class="hero"><div class="hero-in">
     <h1>Free AI help for busy UK families</h1>
-    <p>Print the calendar and meal planner, or fill in a prompt and let AI draft your week. Everything here is free and you don’t need to give an email.</p>
+    <p>Print the calendar, meal planner and AI rules, or fill in a prompt and let AI draft your week. Everything here is free and you don’t need to give an email.</p>
   </div></header>
 
   <main>
     <section class="wrap">
       <h2>Print these</h2>
-      <p class="lead">Both are PDFs for A4 paper, with white backgrounds to save ink.</p>
+      <p class="lead">All three are PDFs for A4 paper, with white backgrounds to save ink.</p>
       <div class="downloads">
         <article class="dl">
           <div class="pic"><img src="free/calendar-preview.jpg" width="877" height="620" alt="March 2027 calendar page with Good Friday, Easter Monday and the clock change marked"></div>
@@ -108,6 +110,12 @@
           <div class="body"><h3>Weekly meal planner</h3>
           <p>Plan lunches and dinners around who’s out, then fill in the shopping list. The last page has the AI prompt that drafts it for you.</p>
           <div><a class="btn" href="free/weekly-meal-planner.pdf" download>Download the planner</a><span class="size">PDF, 3 pages</span></div></div>
+        </article>
+        <article class="dl">
+          <div class="pic tall"><img src="free/rules-preview.jpg" width="620" height="877" alt="Family AI rules sheet with tick boxes for kids, teens and grown-ups"></div>
+          <div class="body"><h3>Family AI rules</h3>
+          <p>One page to read through with your kids. Tick the rules you agree, list the apps you allow and sign it together.</p>
+          <div><a class="btn" href="free/family-ai-rules.pdf" download>Download the rules</a><span class="size">PDF, 1 page</span></div></div>
         </article>
       </div>
     </section>
@@ -146,6 +154,11 @@ Use only what the letter says. If a detail is missing, write “not stated”.
 The letter:</div>
       <button class="btn" type="button" data-copy="school-out">Copy the prompt</button><span class="said" role="status"></span>
       <p style="margin-top:16px">Check the dates against the letter before you add them to the calendar.</p>
+    </section>
+
+    <section class="wrap">
+      <div class="nat5"><h2>Nat 5s or Highers this year?</h2>
+      <p>I also made a free revision site for pupils in Scotland, with practice questions for 14 Nat 5 subjects and 12 Highers, Maths included. <a href="https://nat5scotland.com/">Go to Nat 5 Scotland</a></p></div>
     </section>
 
     <section class="wrap">
