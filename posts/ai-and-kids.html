@@ -300,6 +300,13 @@
     .nav-right { display: flex; align-items: center; gap: 18px; }
     .nav-shop { background: var(--teal); color: var(--dark); font-size: 13px; font-weight: 500; padding: 7px 15px; border-radius: 6px; text-decoration: none; white-space: nowrap; transition: background 0.15s; }
     .nav-shop:hover { background: #9FE1CB; }
+    .extra { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 24px; margin: 32px 0; display: flex; gap: 24px; align-items: center; }
+    .extra img { width: 130px; height: auto; border: 1px solid var(--border); flex: none; }
+    .extra h2, .post-body .extra h2 { font-size: 20px; margin: 0 0 8px; padding: 0; border: 0; }
+    .extra p, .post-body .extra p { margin: 0 0 14px; } .extra p:last-child { margin-bottom: 0; }
+    .post-body .extra a { color: #0B6B4E; }
+    .post-body .extra a.extra-btn { display: inline-block; background: var(--dark); color: #fff; font-weight: 500; text-decoration: none; padding: 12px 20px; border-radius: 8px; }
+    @media (max-width: 520px) { .extra { flex-direction: column; align-items: flex-start; } }
   </style>
   <script defer src="/analytics.js"></script>
 </head>
@@ -395,11 +402,29 @@
       </ul>
     </div>
 
+    <div class="extra">
+      <img src="../free/rules-preview.jpg" width="620" height="877" loading="lazy" alt="Family AI rules sheet with tick boxes">
+      <div>
+        <h2>Agree your own rules</h2>
+        <p>Print this free one-page sheet, read it with your kids and sign it together. You don't need to give an email.</p>
+        <p><a class="extra-btn" href="../free/family-ai-rules.pdf" download>Download the AI rules</a></p>
+        <p><a href="../free.html">See the free calendar and meal planner too</a></p>
+      </div>
+    </div>
+
     <div class="warning-box">
       <p><strong>AI makes things up.</strong> It states wrong facts with total confidence, invents references and muddles dates. Treat every answer as a starting point, and check anything important with a textbook, a teacher or a trusted website.</p>
     </div>
 
     <p>Your child will meet AI whether you plan for it or not. Teach them to treat it like a library: a place to look things up, with the work still theirs.</p>
+
+    <div class="extra">
+      <div>
+        <h2>Child sitting Nat 5s or Highers in Scotland?</h2>
+        <p>I made a free revision site with practice questions for 14 Nat 5 subjects and 12 Highers, Maths included. Pupils don't need an account.</p>
+        <p><a href="https://nat5scotland.com/">Go to Nat 5 Scotland</a></p>
+      </div>
+    </div>
 
     <div class="post-footer-nav">
       <a href="../index.html#posts" class="btn-back">← All posts</a>

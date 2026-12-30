@@ -190,11 +190,58 @@ h2{font-size:15pt;margin-bottom:2.5mm}ul{padding-left:5mm}
 <li>Leave out names, addresses and medical details.</li></ul><div class="fill"></div>{foot.format("Page 3 of 3")}</section></html>"""
 
 
+KID_RULES = [
+    "I ask a grown-up before I try a new AI app.",
+    "I keep my full name, school, address, phone number and passwords out of it.",
+    "I ask before I share a photo of anyone, including me.",
+    "For homework, I ask AI to explain. I write the answer in my own words.",
+    "I check important facts somewhere else, because AI gets things wrong.",
+    "I talk to someone I trust about my worries. AI is a computer program.",
+    "If AI says something upsetting or strange, I stop and show a grown-up.",
+]
+ADULT_RULES = [
+    "I check the age limit and settings before I say yes to an app.",
+    "I listen first. Nobody gets into trouble for telling me.",
+    "I follow the privacy and photo rules too.",
+]
+
+
+def rules_html():
+    css = BASE + """
+@page{size:A4 portrait;margin:11mm}
+.page{height:274mm}
+h1{font-size:31pt;letter-spacing:-.03em}.sub{margin:1.5mm 0 5mm;font-size:11.5pt}
+h2{font-size:14pt;margin:0 0 1.5mm}
+.rule{display:flex;gap:4mm;align-items:center;font-size:12.5pt;line-height:1.3;padding:2.5mm 0;border-bottom:.7pt solid #B9B7AD}
+.rule::before{content:"";flex:none;width:6mm;height:6mm;border:1.2pt solid #1D9E75;border-radius:1.5mm}
+.own{color:#5F5E58;font-size:10pt;height:11.5mm}
+.sec{margin-bottom:5.5mm}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{font:600 10pt SG;text-align:left;padding:1mm 2mm;border-bottom:1.6pt solid #1D9E75}
+td{border:.7pt solid #B9B7AD;height:9mm}
+.help{background:#E4F4EC;border-radius:3mm;padding:3.5mm 5mm;font-size:10.5pt}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm;flex:1;align-content:end}
+.sign div{border-bottom:.9pt solid #5F5E58;height:9mm;font-size:9pt;color:#5F5E58}
+"""
+    li = lambda rs: "".join(f'<div class="rule">{html.escape(x)}</div>' for x in rs)
+    return f"""<!doctype html><html lang=en-GB><meta charset=utf-8><title>Our family AI rules</title><style>{css}</style>
+<section class="page"><h1>Our family AI rules</h1>
+<p class="sub">Read each one together, change what doesn’t suit you, and tick what you agree.</p>
+<div class="sec"><h2>Kids and teens</h2>{li(KID_RULES)}</div>
+<div class="sec"><h2>Grown-ups</h2>{li(ADULT_RULES)}<div class="rule own">Our own rule:</div></div>
+<div class="sec"><h2>AI apps we’ve agreed on</h2><table><thead><tr><th>App</th><th>Who can use it</th><th>When and where</th></tr></thead>
+<tbody>{"<tr><td></td><td></td><td></td></tr>" * 3}</tbody></table></div>
+<p class="help"><b>Need to talk?</b> Under-19s in the UK can call Childline free on <b>0800 1111</b>. In an emergency, call 999.</p>
+<div class="sign"><div>Signed</div><div>Signed</div><div>Signed</div><div>We’ll look at this again on</div></div>
+<div class="foot"><span>You can print this page as often as you like.</span><span>Free from <b>ainofluff.co.uk</b></span></div></section></html>"""
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     jobs = []
     tmp = Path(tempfile.mkdtemp())
-    for name, src in [("2027-uk-family-calendar", calendar_html()), ("weekly-meal-planner", planner_html())]:
+    for name, src in [("2027-uk-family-calendar", calendar_html()), ("weekly-meal-planner", planner_html()),
+                      ("family-ai-rules", rules_html())]:
         f = tmp / f"{name}.html"
         f.write_text(src, encoding="utf8")
         jobs.append(subprocess.Popen(["chromium", "--headless", "--disable-gpu", f"--user-data-dir={tmp / name}",
