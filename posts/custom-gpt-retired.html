@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OpenAI retired custom GPTs on 11 December 2026. How to look for your old instructions, and how to rebuild yours as a ChatGPT project. Checked 1 January 2027.">
+  <title>Custom GPT not found? How to get yours back | ainofluff</title>
+  <link rel="canonical" href="https://www.ainofluff.co.uk/posts/custom-gpt-retired.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --dark: #0F1117;
+      --off-white: #F5F5F0;
+      --teal: #1D9E75;
+      --teal-light: #9FE1CB;
+      --surface: #F1EFE8;
+      --muted: #888780;
+      --border: #D3D1C7;
+      --text: #2C2C2A;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--off-white);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    nav {
+      background: var(--dark);
+      padding: 0 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 56px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--off-white);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-logo span { color: var(--teal); }
+
+    .nav-back {
+      font-size: 13px;
+      color: #888780;
+      text-decoration: none;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.15s;
+    }
+
+    .nav-back:hover { color: var(--off-white); }
+
+    .post-hero {
+      background: var(--dark);
+      padding: 64px 5vw 72px;
+    }
+
+    .post-hero-inner { max-width: 680px; margin: 0 auto; }
+
+    .post-cat {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 20px;
+      background: #FAECE7;
+      color: #993C1D;
+    }
+
+    .post-h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 600;
+      color: var(--off-white);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+
+    .post-lede {
+      font-size: 18px;
+      color: #888780;
+      line-height: 1.65;
+      margin-bottom: 28px;
+    }
+
+    .post-meta {
+      font-size: 13px;
+      color: #444441;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .post-meta-dot { width: 3px; height: 3px; border-radius: 50%; background: #444441; }
+
+    .post-body {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 5vw 80px;
+    }
+
+    .post-body p {
+      font-size: 17px;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 24px;
+    }
+
+    .post-body h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      margin: 48px 0 16px;
+      padding-top: 48px;
+      border-top: 1px solid var(--border);
+    }
+
+    .post-body h2:first-of-type { margin-top: 0; padding-top: 0; border-top: none; }
+
+    .post-body h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 32px 0 12px;
+    }
+
+    .post-body strong { font-weight: 500; }
+
+    .post-body a { color: var(--teal); text-decoration: underline; }
+    .post-body a:hover { color: #0F6E56; }
+
+    .layer-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin: 28px 0;
+      border-left: 4px solid var(--teal);
+    }
+
+    .layer-label {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    .layer-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .layer-tools {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .layer-tools strong { color: var(--text); font-weight: 500; }
+
+    .layer-body { font-size: 15px; color: var(--text); line-height: 1.65; }
+    .layer-link { margin-top: 10px; font-size: 14px; }
+    .layer-link a { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+
+    .stat-pull {
+      background: var(--dark);
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin: 36px 0;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .stat-pull-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 42px;
+      font-weight: 600;
+      color: var(--teal);
+      white-space: nowrap;
+    }
+
+    .stat-pull-text { font-size: 15px; color: #888780; line-height: 1.55; }
+    .stat-pull-text cite { font-size: 12px; color: #444441; font-style: normal; display: block; margin-top: 4px; }
+
+    .cost-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      font-size: 15px;
+    }
+
+    .cost-table th {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: left;
+      padding: 10px 14px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .cost-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .cost-table tr:last-child td { border-bottom: none; font-weight: 500; color: var(--teal); }
+    .cost-table tr:hover td { background: var(--surface); }
+
+    .post-footer-nav {
+      border-top: 1px solid var(--border);
+      padding-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      transition: border-color 0.15s;
+    }
+
+    .btn-back:hover { border-color: var(--teal); color: var(--teal); }
+
+    .btn-next {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--off-white);
+      text-decoration: none;
+      padding: 10px 18px;
+      background: var(--dark);
+      border-radius: 6px;
+      transition: background 0.15s;
+    }
+
+    .btn-next:hover { background: #1A1F2B; }
+
+    footer {
+      background: var(--dark);
+      padding: 36px 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--off-white);
+      text-decoration: none;
+    }
+
+    .footer-logo span { color: var(--teal); }
+    .footer-copy { font-size: 12px; color: #888780; }
+
+    @media (max-width: 680px) {
+      .stat-pull { flex-direction: column; gap: 12px; }
+      .cost-table { font-size: 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; }
+    }
+    .nav-right { display: flex; align-items: center; gap: 18px; }
+    .nav-shop { background: var(--teal); color: var(--dark); font-size: 13px; font-weight: 500; padding: 7px 15px; border-radius: 6px; text-decoration: none; white-space: nowrap; transition: background 0.15s; }
+    .nav-shop:hover { background: #9FE1CB; }
+    .post-body ul, .post-body ol { padding-left: 22px; margin: 0 0 24px; }
+    .post-body li { font-size: 16px; line-height: 1.6; margin-bottom: 6px; }
+  </style>
+  <script defer src="/analytics.js"></script>
+</head>
+<body>
+
+  <nav>
+    <a href="../index.html" class="nav-logo">ai<span>nofluff</span></a>
+    <div class="nav-right">
+      <a href="../index.html#posts" class="nav-back">← All posts</a>
+      <a href="../shop.html" class="nav-shop">Shop</a>
+    </div>
+  </nav>
+
+  <header class="post-hero">
+    <div class="post-hero-inner">
+      <span class="post-cat">Small business</span>
+      <h1 class="post-h1">Custom GPT not found? Here's what to do now</h1>
+      <p class="post-lede">OpenAI switched off custom GPTs on 11 December 2026. You may still be able to get your instructions back, and a ChatGPT project can do much of the same job.</p>
+      <div class="post-meta">
+        <span>1 January 2027</span>
+        <span class="post-meta-dot"></span>
+        <span>4 min read</span>
+        <span class="post-meta-dot"></span>
+        <span>@ainofluff</span>
+      </div>
+    </div>
+  </header>
+
+  <article class="post-body">
+
+    <div class="layer-card">
+      <div class="layer-label">The short answer</div>
+      <div class="layer-title">Your GPT won't come back, but its instructions might</div>
+      <div class="layer-body">Request a copy of your ChatGPT data and look for a file called custom_gpts.json. OpenAI says it holds any instructions and settings still available for your GPTs. Then create a project in ChatGPT, paste the instructions in and upload the same files.</div>
+    </div>
+
+    <p>You built a quote helper or an email checker, opened it after Christmas and got "Not Found". Nothing is wrong with your account. OpenAI retired custom GPTs for most accounts at 6pm UK time on 11 December 2026, and it says the change <a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" target="_blank" rel="noopener">affects all ChatGPT plans</a>.</p>
+
+    <p>These steps come from OpenAI's help pages, checked on 1 January 2027. We haven't run them on a live account, so a button may have moved since.</p>
+
+    <h2>Step 1: look for your old instructions</h2>
+
+    <p>Start with your own computer. If you wrote the instructions in a document first, you can skip to step 2.</p>
+
+    <p>Otherwise, ask OpenAI for your data. For a personal GPT, <a href="https://help.openai.com/en/articles/7260999" target="_blank" rel="noopener">OpenAI's export page</a> points you to its Privacy Portal:</p>
+
+    <ol>
+      <li>Go to <a href="https://privacy.openai.com/" target="_blank" rel="noopener">privacy.openai.com</a> and select <strong>Make a Privacy Request</strong>.</li>
+      <li>Choose <strong>I have a consumer ChatGPT account</strong>, then <strong>Download my data</strong>.</li>
+      <li>Follow the instructions and wait for the message. OpenAI says exports can take up to 7 days.</li>
+      <li>Download the file soon after the message arrives, because the link expires.</li>
+      <li>Unzip it and look for <strong>custom_gpts.json</strong>. Your files, if OpenAI included them, are in a folder called <strong>knowledge_files</strong>.</li>
+    </ol>
+
+    <p>A .json file opens in Notepad or TextEdit. It looks messy, but your instructions are in there as ordinary text.</p>
+
+    <p>OpenAI doesn't promise you'll get everything. In its words, recovery "isn't guaranteed". If your GPT belonged to a work account, a personal export won't include it, so ask whoever manages that account.</p>
+
+    <h2>Step 2: rebuild it as a project</h2>
+
+    <p>A project keeps your instructions, files and chats in one place. OpenAI suggests projects for ongoing work such as writing, research and planning. Free accounts get them too.</p>
+
+    <ol>
+      <li>In ChatGPT on the web, hover over <strong>Projects</strong> in the sidebar and select the plus sign.</li>
+      <li>Give the project a name and select <strong>Create project</strong>.</li>
+      <li>Open the three-dot menu, choose <strong>Project settings</strong> and paste your instructions into the <strong>Instructions</strong> box.</li>
+      <li>Upload the files your GPT used, such as your price list.</li>
+      <li>Start a new chat inside the project and try a job you know the answer to.</li>
+    </ol>
+
+    <p>The number of files depends on your plan. These limits are from <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener">OpenAI's projects page</a>:</p>
+
+    <table class="cost-table">
+      <thead><tr><th>Plan</th><th>Files in each project</th></tr></thead>
+      <tbody>
+        <tr><td>Free</td><td>5</td></tr>
+        <tr><td>Go and Plus</td><td>25</td></tr>
+        <tr><td>Pro, Business, Edu and Enterprise</td><td>40</td></tr>
+      </tbody>
+    </table>
+
+    <p>On the free plan with more than five files? Combine the short ones into a single document before you upload them.</p>
+
+    <h2>What you'll need to redo by hand</h2>
+
+    <ul>
+      <li><strong>Links to other services.</strong> If your GPT used custom actions to talk to another app, those don't carry over.</li>
+      <li><strong>Sharing.</strong> Customers or staff who used your GPT need a new invitation. Your old link won't work.</li>
+      <li><strong>Old chats.</strong> You can still read them, but you can't add to them or move them into a project.</li>
+    </ul>
+
+    <h2>Can I still turn my GPT into a plugin?</h2>
+
+    <p>Probably not. OpenAI gave people a "Migrate to plugin" button before the deadline. Since 11 December, that button works only for accounts OpenAI gave a later date. If yours is one of them, you'll have had a notice with your date. Open <strong>My GPTs</strong> and move it before then.</p>
+
+    <p>If you did move your GPT in time, your instructions and files are in the plugin. Read them through before you rely on it.</p>
+
+    <h2>If someone else made the GPT</h2>
+
+    <p>Ask them whether they've made a replacement. You can't move a GPT you only used, and having had access to the old one doesn't give you access to the new one.</p>
+
+    <h2>Keep your own copy this time</h2>
+
+    <p>Put your instructions in a document on your computer, with a list of the files that go with them. Any AI tool that takes written instructions can use that document, so the next change like this costs you ten minutes instead of a tool you depend on.</p>
+
+    <p>Not sure ChatGPT is still the right choice? Our <a href="ai-tools-small-business.html">free AI tools guide</a> lists free plans worth trying, and the <a href="../free.html">free downloads page</a> has more to help you plan.</p>
+
+    <p>Sources: OpenAI's help pages on <a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" target="_blank" rel="noopener">custom GPT retirement</a>, <a href="https://help.openai.com/en/articles/7260999" target="_blank" rel="noopener">data exports</a> and <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt" target="_blank" rel="noopener">projects</a>, checked on 1 January 2027. The retirement page gives the time as 18:00 UTC.</p>
+
+    <div class="post-footer-nav">
+      <a href="../index.html#posts" class="btn-back">← All posts</a>
+      <a href="ai-tools-small-business.html" class="btn-next">Next: Free AI tools for UK small businesses →</a>
+    </div>
+
+  </article>
+
+  <footer>
+    <a href="../index.html" class="footer-logo">ai<span>nofluff</span></a>
+    <p class="footer-copy">© 2026 ainofluff · <a href="https://instagram.com/ainofluff" style="color:#888780;">@ainofluff</a> · <a href="https://youtube.com/@ainofluffuk" style="color:#888780;">YouTube</a> · <a href="../privacy.html" style="color:#888780;">Privacy</a> · <a href="../privacy.html#cookies" data-cookie-settings style="color:#888780;">Cookie settings</a></p>
+  </footer>
+
+</body>
+</html>
