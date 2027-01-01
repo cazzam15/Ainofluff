@@ -1,57 +1,57 @@
-# AInofluff today: 31 December 2026
-Date: 2026-12-31
+# AInofluff today: 1 January 2027
+Date: 2027-01-01
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: Google says an attacker stole code for two Gemini AI models over Christmas
-Link: https://www.ainofluff.co.uk/news.html#n-2026-12-31-google-gemini-model-code-stolen-christmas
-Summary: Google’s parent company says someone broke into a Gemini testing system on 24 and 25 December and copied code from two of its AI models. Google has found no sign that user data was touched.
-Source: Alphabet’s Form 8-K filing with the US SEC, https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2026-12-31-google-gemini-model-code-stolen-christmas.png
-Image alt text: The headline "Gemini AI code stolen over Christmas" above "Copied from a Google testing system" and "No sign user data was touched".
+Headline: German consumer group challenges Meta’s Muse AI agent terms over fees and data
+Link: https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
+Summary: A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent. It objects to clauses on fees, age checks, monitoring and other people’s data.
+Source: Verbraucherzentrale Niedersachsen’s press release (in German), https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2027-01-01-german-consumer-group-challenges-meta-muse-terms.png
+Image alt text: The headline "Consumer group challenges Muse terms" above "German group sends Meta a warning" and "Objects to fee and data clauses".
 
 ## X (280 characters or fewer, link included)
-An attacker copied code for two Gemini AI models from a Google testing system on 24 and 25 December. Google says it found no sign that user data was touched. You don't need to do anything.
-https://www.ainofluff.co.uk/news.html#n-2026-12-31-google-gemini-model-code-stolen-christmas
+A German consumer group has sent Meta a formal warning over the terms for Muse, its AI agent. Its objections: fees Meta can bring in at any time, age checks and other people’s data. Muse is in the UK too.
+https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-Google’s parent company Alphabet says an attacker got into a Gemini testing system on 24 and 25 December, using a weakness involving an employee’s login.
+A consumer group in Lower Saxony, Germany, has sent Meta a formal warning letter over the terms for Muse, Meta’s AI agent.
 
-They copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google has found no sign of tampering or of access to user data, and its products work normally.
+It objects that Meta can bring in fees at any time, even during a free trial, and can monitor or block what the agent does. Users must also make sure other people have consented when Muse reads their contacts or emails.
 
-Get an email or text about this asking you to log in? Ignore it.
-https://www.ainofluff.co.uk/news.html#n-2026-12-31-google-gemini-model-code-stolen-christmas
+Muse is available in the UK. Check which apps you connect to it.
+https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-Over Christmas, someone broke into a Google testing system and copied code for two Gemini AI models.
+A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent.
 
-Google’s parent company Alphabet told US regulators on 29 December. The attacker used a weakness involving an employee’s login and got in on 24 and 25 December.
+Verbraucherzentrale Niedersachsen says Meta can bring in fees at any time, even during a free trial. Meta can also estimate your age without saying how, and monitor, block or change what the agent does.
 
-Google has found no sign of tampering with the models and no sign that user data was touched. Its products work normally, and it’s working with law enforcement to find the attacker.
+Another clause puts the job of getting other people’s consent on you, when Muse reads their contacts, emails or chats.
 
-Keep using Gemini as normal. If a message about this breach asks you to log in or reset your password, ignore it and open your Google account yourself.
+Muse is available in the UK. Using it? Check which apps you link, remove the ones you don’t need, and decide in Settings, under Data controls, whether Meta can train its AI on your chats.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Alphabet, 29 Dec 2026.
+Source: Verbraucherzentrale Niedersachsen, 28 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-Over Christmas, an attacker broke into a Google testing system and copied code for two Gemini AI models: Gemini 4 Hydrogen and Gemini 4 Carbon.
+A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent.
 
-Alphabet, Google’s owner, told US regulators on 29 December. The break-in happened on 24 and 25 December through a weakness involving an employee’s login. Google has found no sign of tampering and no sign that customer, user or training data was accessed.
+Verbraucherzentrale Niedersachsen objects to clauses that let Meta bring in fees at any time, even during a free trial, estimate users’ ages without explaining how, and monitor or block what the agent does. Users must also make sure other people have given any consent the law requires when Muse reads their contacts, emails or chat histories.
 
-Using Gemini? Carry on as normal. Watch out for emails or texts that mention the breach and ask you to log in.
+The letter covers Germany. Muse is available in the UK too, so if you use it, check what you connect and what Meta can do with it.
 
-https://www.ainofluff.co.uk/news.html#n-2026-12-31-google-gemini-model-code-stolen-christmas
+https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Gemini AI code stolen over Christmas
-No sign user data was touched
-Keep using Gemini as normal
+Consumer group challenges Muse terms
+Fees, age checks, other people’s data
+Check what you connect to Muse
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Google #Gemini #CyberSecurity
+#AI #AInews #Meta #Privacy #ConsumerRights
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:

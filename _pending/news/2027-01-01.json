@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "slug": "german-consumer-group-challenges-meta-muse-terms",
+  "company": "Verbraucherzentrale Niedersachsen",
+  "headline": "German consumer group challenges Meta’s Muse AI agent terms over fees and data",
+  "summary": "A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent. It objects to clauses on fees, age checks, monitoring and other people’s data.",
+  "body": [
+    "Verbraucherzentrale Niedersachsen, a consumer organisation in Lower Saxony, Germany, has sent Meta a formal warning letter over the terms for Muse. It announced the move on 28 December. Muse is Meta’s AI agent: you chat to it and it handles tasks in the apps you connect, such as email and your calendar.",
+    "The group lists several problems. Meta reserves the right to bring in fees at any time, even during a free trial. It can estimate your age without explaining how or why. It can monitor, record, block or change what the agent does at its own discretion. And you have to make sure other people have given any consent the law requires when Muse reads their details, such as your contacts, emails or chat histories. Tiana Schönbohm, a legal expert at the group, says pushing that data protection duty onto consumers isn’t legally tenable.",
+    "The letter covers Meta’s terms in Germany, and the group’s press release mentions no court case. Muse is available in the UK too, the Competition and Markets Authority confirms. Using it here? You face the same choices about what to connect and what Meta can do with it."
+  ],
+  "do_this": [
+    "When you set up Muse, check which apps you link and what it can read, then remove any links you don’t need.",
+    "Decide whether Meta can use your Muse chats to train its AI. Meta says you can switch this on or off in Settings, under Data controls.",
+    "Switch training off early if you want it off: the German group warns that turning it off later doesn’t guarantee your data wasn’t already used."
+  ],
+  "source_url": "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272",
+  "source_name": "Verbraucherzentrale Niedersachsen’s press release (in German)",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272",
+    "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+    "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+    "https://gemini.google/release-notes/"
+  ]
+}
