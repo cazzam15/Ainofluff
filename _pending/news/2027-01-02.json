@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-02",
+  "slug": "uk-subscription-rules-cover-ai-plans",
+  "company": "Department for Business, Innovation, Science and Trade",
+  "headline": "New UK subscription rules cover AI plans you start from 1 January",
+  "summary": "New UK rules for subscriptions came into force on 1 January. Start a personal paid AI plan now and the company owes you renewal reminders, 14 days to change your mind and a way to cancel online.",
+  "body": [
+    "New UK rules for subscriptions came into force on 1 January. They cover any subscription you start from that date that renews and charges you automatically, unless it falls into an excluded group such as utilities, insurance, financial products or telecoms. Paid AI chatbot plans don’t appear on the excluded list, so a personal monthly plan you take out this month comes under the rules.",
+    "The company has to tell you clearly what you’re signing up to before you pay. It must send a written reminder, by email or text for example, before a free or cheap trial ends, and roughly every six months on a monthly plan. You get 14 days to change your mind at the start, and another 14 days after a trial ends or an annual plan renews. Signed up online? You must be able to cancel online too. Government guidance says an email address alone doesn’t count as a straightforward way out.",
+    "Plans you started before 1 January stay outside the rules, although the guidance calls equal treatment for existing customers best practice. Business subscriptions fall outside them as well, including seats a firm buys for its staff. The Competition and Markets Authority enforces the rules and can fine a business up to 10% of its global turnover. The government puts the average saving at £14 a month for every unwanted subscription you leave sooner."
+  ],
+  "do_this": [
+    "Starting a paid AI plan this month? Keep the sign-up email and note the date any free trial ends.",
+    "Look out for the reminder before a trial turns into a full-price plan. Once the first full payment goes out, you have 14 days to cancel.",
+    "Paying for AI through a business account? These rules don’t apply, so check the cancellation terms in your contract."
+  ],
+  "source_url": "https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf",
+  "source_name": "Government guidance on the new subscription rules",
+  "checked_sources": [
+    "https://www.gov.uk",
+    "https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf",
+    "https://competitionandmarkets.blog.gov.uk/2026/12/30/does-your-business-follow-the-new-subscription-rules/",
+    "https://www.gov.uk/government/news/pm-starts-roll-out-of-everyday-fixes-on-the-cost-of-living-ending-rip-off-discounts-and-subscription-traps"
+  ]
+}

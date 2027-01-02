@@ -1,57 +1,57 @@
-# AInofluff today: 1 January 2027
-Date: 2027-01-01
+# AInofluff today: 2 January 2027
+Date: 2027-01-02
 Status: READY TO POST
 Verified: fact-checked against the sources below by Claude's daily news run. Caroline
 approved posting verified daily stories without review (2 Dec 2026). Post once, as written.
 
-Headline: German consumer group challenges Meta’s Muse AI agent terms over fees and data
-Link: https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
-Summary: A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent. It objects to clauses on fees, age checks, monitoring and other people’s data.
-Source: Verbraucherzentrale Niedersachsen’s press release (in German), https://www.verbraucherzentrale-niedersachsen.de/pressemitteilungen/verbraucherzentrale-niedersachsen-mahnt-meta-wegen-kiagent-muse-ab-128272
-Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2027-01-01-german-consumer-group-challenges-meta-muse-terms.png
-Image alt text: The headline "Consumer group challenges Muse terms" above "German group sends Meta a warning" and "Objects to fee and data clauses".
+Headline: New UK subscription rules cover AI plans you start from 1 January
+Link: https://www.ainofluff.co.uk/news.html#n-2027-01-02-uk-subscription-rules-cover-ai-plans
+Summary: New UK rules for subscriptions came into force on 1 January. Start a personal paid AI plan now and the company owes you renewal reminders, 14 days to change your mind and a way to cancel online.
+Source: Government guidance on the new subscription rules, https://assets.publishing.service.gov.uk/media/6acf97da2de3184ccf8b814e/subscription-contracts-rules-guidance.pdf
+Image: https://raw.githubusercontent.com/cazzam15/Ainofluff/main/social/2027-01-02-uk-subscription-rules-cover-ai-plans.png
+Image alt text: The headline "New rules for AI plans from 1 Jan" above "Reminders before trials end" and "14 days to change your mind".
 
 ## X (280 characters or fewer, link included)
-A German consumer group has sent Meta a formal warning over the terms for Muse, its AI agent. Its objections: fees Meta can bring in at any time, age checks and other people’s data. Muse is in the UK too.
-https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
+New UK subscription rules started on 1 January. Start a personal paid AI plan now and you get reminders before a trial ends, 14 days to change your mind and an online way to cancel. Older plans and business accounts aren't covered.
+https://www.ainofluff.co.uk/news.html#n-2027-01-02-uk-subscription-rules-cover-ai-plans
 
 ## Threads / Bluesky (500 characters or fewer, link included)
-A consumer group in Lower Saxony, Germany, has sent Meta a formal warning letter over the terms for Muse, Meta’s AI agent.
+New UK subscription rules came into force on 1 January, and they cover paid AI chatbot plans.
 
-It objects that Meta can bring in fees at any time, even during a free trial, and can monitor or block what the agent does. Users must also make sure other people have consented when Muse reads their contacts or emails.
+Take out a personal plan from now and the company must remind you in writing before a trial ends. You get 14 days to change your mind, plus another 14 days after a trial turns into a paid plan. Joined online? You can cancel online.
 
-Muse is available in the UK. Check which apps you connect to it.
-https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
+Plans started before 1 January and business accounts fall outside the rules.
+https://www.ainofluff.co.uk/news.html#n-2027-01-02-uk-subscription-rules-cover-ai-plans
 
 ## Instagram (links don't click: end with "Full story: link in bio.")
-A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent.
+New UK subscription rules came into force on 1 January. Thinking of paying for an AI chatbot this month? They cover you.
 
-Verbraucherzentrale Niedersachsen says Meta can bring in fees at any time, even during a free trial. Meta can also estimate your age without saying how, and monitor, block or change what the agent does.
+The company must send a written reminder before a free or cheap trial ends, and roughly every six months on a monthly plan.
 
-Another clause puts the job of getting other people’s consent on you, when Muse reads their contacts, emails or chats.
+You get 14 days to change your mind at the start, and another 14 days after a trial ends or an annual plan renews. Signed up online? You must be able to cancel online.
 
-Muse is available in the UK. Using it? Check which apps you link, remove the ones you don’t need, and decide in Settings, under Data controls, whether Meta can train its AI on your chats.
+Plans you started before 1 January stay outside the rules. So do business accounts.
 
 Full story: link in bio.
 Follow @ainofluff for more plain-English AI updates.
-Source: Verbraucherzentrale Niedersachsen, 28 Dec 2026.
+Source: GOV.UK, 30 Dec 2026.
 
 ## Facebook / LinkedIn (link included)
-A German consumer group has sent Meta a formal warning letter over the terms for Muse, its AI agent.
+New UK subscription rules came into force on 1 January. They cover subscriptions that renew automatically, and paid AI chatbot plans aren't on the excluded list.
 
-Verbraucherzentrale Niedersachsen objects to clauses that let Meta bring in fees at any time, even during a free trial, estimate users’ ages without explaining how, and monitor or block what the agent does. Users must also make sure other people have given any consent the law requires when Muse reads their contacts, emails or chat histories.
+Start a personal AI plan from now and the company must send a written reminder before a trial ends, and roughly every six months on a monthly plan. You get 14 days to change your mind at the start, and another 14 days after a trial ends or an annual plan renews. If you signed up online, you must be able to cancel online.
 
-The letter covers Germany. Muse is available in the UK too, so if you use it, check what you connect and what Meta can do with it.
+Small business owners, take note: business subscriptions, including seats bought for staff, fall outside the rules. Check the cancellation terms in your contract.
 
-https://www.ainofluff.co.uk/news.html#n-2027-01-01-german-consumer-group-challenges-meta-muse-terms
+https://www.ainofluff.co.uk/news.html#n-2027-01-02-uk-subscription-rules-cover-ai-plans
 
 ## TikTok / Reels on-screen text (3 short lines, under 40 characters each)
-Consumer group challenges Muse terms
-Fees, age checks, other people’s data
-Check what you connect to Muse
+New UK rules for AI plans from 1 Jan
+Reminders before trials end
+14 days to change your mind
 
 ## Hashtags (use 3 to 5)
-#AI #AInews #Meta #Privacy #ConsumerRights
+#AI #AInews #ConsumerRights #Subscriptions
 
 Rules for the posting bot: keep every fact, figure and date exactly as written. You may
 shorten, never add claims. Keep the source line. If anything looks wrong, don't post:
